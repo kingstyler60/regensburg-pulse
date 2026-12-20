@@ -493,7 +493,7 @@ def collect_events(now: datetime) -> dict[str, Any]:
     for (items, error), name in zip(subresults, ("AllEvents", "Eventbrite")):
         counts[name] = len(items)
         if error:
-            failures.append(f"{name}: {clean_text(error, 80)}")
+            failures.append(f"{name} derzeit nicht erreichbar")
         for item in items:
             key = item["id"].removeprefix("event-")
             current = merged.get(key)
