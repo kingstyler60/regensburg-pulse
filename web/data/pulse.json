@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-20T21:35:10Z",
+ "generatedAt": "2026-12-20T21:37:54Z",
  "windowDays": 30,
  "stats": {
   "items": 22,
@@ -20,7 +20,7 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 45 Termine · Eventbrite: 0 Termine · Eventbrite: HTTPError: HTTP Error 405: Not Allowed",
+   "detail": "AllEvents: 45 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
    "count": 45
   },
   {
@@ -60,7 +60,7 @@
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 5,
+    "resultCount": 6,
     "relevantCount": 1
    }
   ]
