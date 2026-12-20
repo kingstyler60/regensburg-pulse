@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-20T21:30:57Z",
+ "generatedAt": "2026-12-20T21:35:10Z",
  "windowDays": 30,
  "stats": {
   "items": 22,
-  "events": 49,
-  "new": 71,
+  "events": 45,
+  "new": 67,
   "sourcesOk": 4,
   "sourcesTotal": 4
  },
@@ -20,13 +20,13 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 46 Termine · Eventbrite: 5 Termine",
-   "count": 49
+   "detail": "AllEvents: 45 Termine · Eventbrite: 0 Termine · Eventbrite: HTTPError: HTTP Error 405: Not Allowed",
+   "count": 45
   },
   {
    "id": "news",
    "ok": true,
-   "detail": "3/4 Suchanfragen · 5 aktuelle Meldungen",
+   "detail": "4/4 Suchanfragen · 5 aktuelle Meldungen",
    "count": 5
   },
   {
@@ -54,13 +54,13 @@
    {
     "query": "Regensburg Techno",
     "ok": true,
-    "resultCount": 6,
+    "resultCount": 9,
     "relevantCount": 1
    },
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 7,
+    "resultCount": 5,
     "relevantCount": 1
    }
   ]
@@ -637,6 +637,27 @@
    "isNew": true
   },
   {
+   "id": "event-7d535406c1ab8f6109",
+   "kind": "event",
+   "category": "culture",
+   "title": "ROMEO, JULIA & | Tanzabend von Dan Pelleg und Marko E. Weigert",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/romeo-julia-and-tanzabend-von-dan-pelleg-und-marko-e-weigert/200031069669245",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-22T00:00:00Z",
+   "eventEnd": "2026-12-22T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Bismarckplatz 7, 93047 Regensburg, Germany, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
    "id": "event-b4011decdf12b4393c",
    "kind": "event",
    "category": "concert",
@@ -659,45 +680,24 @@
    "isNew": true
   },
   {
-   "id": "event-7d535406c1ab8f6109",
+   "id": "event-1640a14f1609f3aeed",
    "kind": "event",
    "category": "culture",
-   "title": "ROMEO, JULIA & | Tanzabend von Dan Pelleg und Marko E. Weigert",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/romeo-julia-and-tanzabend-von-dan-pelleg-und-marko-e-weigert/200031069669245",
+   "title": "DI NERO WINTERGARDEN 21.11.-05.01.27",
+   "excerpt": "**DI NERO WINTERGARDEN – WINTERFEELING PUR!** Funkelnde Weihnachtslichter, wunderschön beleuchtete Christbäume und eine ganz besondere Atmosphäre – unser DI NERO Wintergarden ist wieder einer der schönsten Treffpunkte für gemütliche Winterabende mitten i",
+   "url": "https://allevents.in/regensburg/di-nero-wintergarden-2111-050127/200031334555425",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2026-12-22T00:00:00Z",
-   "eventEnd": "2026-12-22T23:59:00Z",
+   "eventStart": "2026-12-23T00:00:00Z",
+   "eventEnd": "2026-12-31T00:00:00Z",
    "dateOnly": true,
-   "venue": "Bismarckplatz 7, 93047 Regensburg, Germany, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
+   "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Kultur"
+    "Weihnacht"
    ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-1476955061d636e39b",
-   "kind": "event",
-   "category": "party",
-   "title": "SalsaBachata Party | 2 Areas",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-27T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party"
-   ],
-   "firstSeenAt": "2026-12-20T21:30:57Z",
+   "firstSeenAt": "2026-12-20T21:35:10Z",
    "isNew": true
   },
   {
@@ -767,29 +767,6 @@
    "isNew": true
   },
   {
-   "id": "event-c5feb2858bc7acb288",
-   "kind": "event",
-   "category": "culture",
-   "title": "DonauwelleComedy Open Mic im Tiki Beat",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-27T00:00:00Z",
-   "eventEnd": "2026-12-27T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Comedy",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:30:57Z",
-   "isNew": true
-  },
-  {
    "id": "event-0d10e38cb0e33afc96",
    "kind": "event",
    "category": "party",
@@ -840,7 +817,7 @@
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/pink-haus-silvester-rave/100002004856992233",
    "source": "events",
-   "sourceLabel": "AllEvents · Eventbrite",
+   "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-31T00:00:00Z",
    "eventEnd": "2027-01-01T00:00:00Z",
@@ -999,6 +976,25 @@
    "isNew": true
   },
   {
+   "id": "event-d73506c0fe49c385d1",
+   "kind": "event",
+   "category": "culture",
+   "title": "Regensburgs großes Speed Dating Event",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
    "id": "event-8846881d9736ee4de8",
    "kind": "event",
    "category": "culture",
@@ -1021,30 +1017,11 @@
    "isNew": true
   },
   {
-   "id": "event-d73506c0fe49c385d1",
-   "kind": "event",
-   "category": "culture",
-   "title": "Regensburgs großes Speed Dating Event",
-   "excerpt": "Du lernst beim Speed Dating bis zu 10 Singles in einem Gespräch kennen. Jedes Speed Dating wird von einem unserere Love Angels moderiert.About this EventTriff viele neue Singles in Regensburg bei einem unserer Speed",
-   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
-   "source": "events",
-   "sourceLabel": "AllEvents · Eventbrite",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
    "id": "event-0148054beeaa332b8e",
    "kind": "event",
    "category": "concert",
    "title": "MYLO IS BACK mit DJ Tom Larusso - Di.05.01.27",
-   "excerpt": "MYLO IS BACK – DIE REVIVAL PARTY! 🔥 ❤️ WISST IHR NOCH? DIE GUTE ALTE MYLO-ZEIT! ❤️ Die legendären Ü30-Partys, die weit über Regensburg hinaus bekannt waren! 🥳 🎶 Der beste Sound! 💃 Die beste Stimmung! 🕺 Die besten Partypeople! 🍾 Und Nächte, die man nie",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/mylo-is-back-mit-dj-tom-larusso-di050127/200031066472324",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -1054,9 +1031,7 @@
    "dateOnly": true,
    "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
-   "tags": [
-    "Party"
-   ],
+   "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": true
   },
@@ -1186,25 +1161,6 @@
    "isNew": true
   },
   {
-   "id": "event-3af19c0671871879e0",
-   "kind": "event",
-   "category": "culture",
-   "title": "HORSCH Seminar in Schwandorf 2027",
-   "excerpt": "Acker- und Pflanzenbau unter Druck: Mit klugen Strategien gegen die Herausforderungen",
-   "url": "https://www.eventbrite.de/e/horsch-seminar-in-schwandorf-2027-tickets-2006059638380",
-   "source": "events",
-   "sourceLabel": "Eventbrite",
-   "publishedAt": null,
-   "eventStart": "2027-01-13T00:00:00Z",
-   "eventEnd": "2027-01-13T23:59:00Z",
-   "dateOnly": true,
-   "venue": "HORSCH Maschinen SE & Co. KG, Sitzenhof 1, 92421, Schwandorf",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
    "id": "event-dcd702a3971f4c5e22",
    "kind": "event",
    "category": "culture",
@@ -1240,27 +1196,6 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-392d24847d9b8747c6",
-   "kind": "event",
-   "category": "culture",
-   "title": "Physiotherapie meets Orthopädie – Oberwiesenthal 2027.",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/physiotherapie-meets-orthopädie-oberwiesenthal-2027/200031148956004",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-15T00:00:00Z",
-   "eventEnd": "2027-01-16T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Paracelsusstraße 2, 93053 Regensburg, Germany, Paracelsusstraße 2, 93053 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Studenten"
-   ],
-   "firstSeenAt": "2026-12-20T21:30:57Z",
    "isNew": true
   },
   {
@@ -1327,38 +1262,19 @@
    "isNew": true
   },
   {
-   "id": "event-4078247ff48b2c6685",
-   "kind": "event",
-   "category": "culture",
-   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Michael Mauerer",
-   "excerpt": "Am Donnerstag, 21.01.2027, findet unser nächster Unternehmer:DIALOG wieder im Sorat Insel Hotel in Regensburg statt.",
-   "url": "https://www.eventbrite.de/e/bvmid-unternehmerdialog-mit-einem-powervortrag-von-michael-mauerer-tickets-2005266785937",
-   "source": "events",
-   "sourceLabel": "Eventbrite",
-   "publishedAt": null,
-   "eventStart": "2027-01-21T00:00:00Z",
-   "eventEnd": "2027-01-21T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, 93059, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
    "id": "event-4d2e9ca8e7d3e4bb84",
    "kind": "event",
    "category": "culture",
    "title": "Female Business Meetup Regensburg",
-   "excerpt": "Bist du selbständig und willst dich mit gleichgesinnten Frauen aus deinem Umkreis vernetzen?",
-   "url": "https://www.eventbrite.de/e/female-business-meetup-regensburg-tickets-2005780462357",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
    "source": "events",
-   "sourceLabel": "Eventbrite",
+   "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-21T00:00:00Z",
    "eventEnd": "2027-01-21T23:59:00Z",
    "dateOnly": true,
-   "venue": "nineOfive Regensburg, Babostraße 113, 93055, Regensburg",
+   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
