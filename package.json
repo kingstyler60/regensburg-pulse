@@ -1,0 +1,13 @@
+{
+  "name": "regensburg-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Täglich neuer Blick auf Veranstaltungen, Community und Stadtleben in Regensburg.",
+  "scripts": {
+    "serve": "node tests/serve.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.1"
+  }
+}

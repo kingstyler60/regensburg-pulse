@@ -1,0 +1,1570 @@
+{
+ "schemaVersion": 1,
+ "city": "Regensburg",
+ "generatedAt": "2026-12-20T21:30:57Z",
+ "windowDays": 30,
+ "stats": {
+  "items": 22,
+  "events": 49,
+  "new": 71,
+  "sourcesOk": 4,
+  "sourcesTotal": 4
+ },
+ "sources": [
+  {
+   "id": "reddit",
+   "ok": true,
+   "detail": "61 Beiträge im 30-Tage-Fenster · 5 Themen + 11 Community-Tipps",
+   "count": 16
+  },
+  {
+   "id": "events",
+   "ok": true,
+   "detail": "AllEvents: 46 Termine · Eventbrite: 5 Termine",
+   "count": 49
+  },
+  {
+   "id": "news",
+   "ok": true,
+   "detail": "3/4 Suchanfragen · 5 aktuelle Meldungen",
+   "count": 5
+  },
+  {
+   "id": "last30days",
+   "ok": true,
+   "detail": "3/3 Suchläufe erfolgreich · 1 frische, passende Treffer",
+   "count": 1
+  }
+ ],
+ "last30days": {
+  "engine": "last30days 5.1.0",
+  "commit": "827d1080b3dfde26158dc8705176d3dfbef8061c",
+  "queries": [
+   "Regensburg Party",
+   "Regensburg Techno",
+   "Regensburg Konzert"
+  ],
+  "runs": [
+   {
+    "query": "Regensburg Party",
+    "ok": true,
+    "resultCount": 11,
+    "relevantCount": 1
+   },
+   {
+    "query": "Regensburg Techno",
+    "ok": true,
+    "resultCount": 6,
+    "relevantCount": 1
+   },
+   {
+    "query": "Regensburg Konzert",
+    "ok": true,
+    "resultCount": 7,
+    "relevantCount": 1
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "news-0dd3e84bf4f3dd872d",
+   "kind": "news",
+   "category": "news",
+   "title": "Kulturrat bei schillerndem Event in Regensburg gegründet: Wer schaffte es in den Vorstand?",
+   "excerpt": "Meldung von Mittelbayerische Zeitung.",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSlREaEcyY21Lb1hnbHZlQW5YOEMtaDZORFpmMUZBZDlzWEpnMEhjN2o1WEtZWWoybzRKRUJucFVYQUc3NGd0MFpCOVhYUXQ1RzFfMnk0amtPZDA4TGtkdlpQZ2RkXzhKVDZjUEk0WG5EQmxkZHFxcXZMYUREcEJxdXFHVHhqZmJMOXlVWnV2akVIRHF3dHlZTkkwaTFqR2VuT3lONmZpM0ZlSUF1LWhiX2tDak40cmlBVmxGbGlseV80SG1yQ1JBaW5KSVpERkk2WnJXUTlaZ243aTJPSjdnaHdMaVdMZ2NxdUhv?oc=5",
+   "source": "news",
+   "sourceLabel": "Mittelbayerische Zeitung",
+   "publishedAt": "2026-12-17T14:45:36Z",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "news-e2506e5c54607cd914",
+   "kind": "news",
+   "category": "culture",
+   "title": "Märchenhaftes im Winter: Was die Opern in München, Nürnberg und Regensburg zu bieten haben",
+   "excerpt": "Meldung von SZ.de.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd05WSE1LN3gyYnUzTEs4ZXhCVU5UWnZLMjNSOGJZU2xoTmhHQzNTMmVDc2pFSmdBODk1WUpJenVKYnp6Q0t4Z19XX0RtcUFMaWlXNm5aVTdXNE9wd0FYOWFBRGZZRXE5b0IzS2ZWMDRmSFBuMTYwb2JyTUFaX2twYk9ITE0xUnVSTkZuSExCenMxaHVTZjVLcXhUNDdsX1hBWGRzUjhOc0FBTVhCejNTSFNQcDFKNnJEdXl3?oc=5",
+   "source": "news",
+   "sourceLabel": "SZ.de",
+   "publishedAt": "2026-12-16T11:52:52Z",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-e966089848cd1bf04f",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Finden von events“",
+   "excerpt": "Wie kommt man denn ins Gassengeflüster? Hör ständig Leute drüber reden und das war’s 😅 Aber danke für deinen Kanal - Sau praktisch!",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yknk4u/finden_von_events/19u4ewdloqg01/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-14T18:20:28Z",
+   "engagement": {
+    "points": 2,
+    "comments": 0
+   },
+   "tags": [],
+   "author": "straightouttabavaria",
+   "context": "Finden von events",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-e6f440fab22f6381d6",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Finden von events“",
+   "excerpt": "Ich versuchs in meinem WhatsApp Kanal zu sammeln. Es gibt auch noch die Gruppe Gassengeflüster Regensburg, dort gibts bisschen mehr Gastro-Insider, an die ich irgendwie nicht komme :D Aber unterm Strich ist es brutal schwierig, an alles zu kommen, weil die Infos überall verstreut sind. Manchmal werden die coolsten Sachen nur in der Story von irgendwelchen Randoms beworben. Oder die Kneipen/Clubs selbst kündigens drei Sekunden vorher an. Es gibt schon Gruppen für alles mögliche, aber reinkommen und wissen ist immer …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yknk4u/finden_von_events/19u43zsiws4u8/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-14T14:15:58Z",
+   "engagement": {
+    "points": 5,
+    "comments": 0
+   },
+   "tags": [
+    "Party"
+   ],
+   "author": "straightouttabavaria",
+   "context": "Finden von events",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "post-d6b4ec6d3572cf945c",
+   "kind": "post",
+   "category": "party",
+   "title": "Finden von events",
+   "excerpt": "Hey, ich studiere seit Kurzem in Regensburg und wollte mal fragen, wo man hier Partys, Events oder Hauspartys findet. Gibt es bestimmte Gruppen, Instagram-Seiten oder was anderes?",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yknk4u/finden_von_events/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg",
+   "publishedAt": "2026-12-14T13:58:35Z",
+   "engagement": {
+    "points": 1,
+    "comments": 4
+   },
+   "tags": [
+    "Party"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-2240e932a39ea3ef43",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Musiker aus Regensburg, Deggendorf und Umgebung gesucht! 🎸“",
+   "excerpt": "Hey. Komm doch mal zum Open Jam vom STWNO.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yhnv5e/musiker_aus_regensburg_deggendorf_und_umgebung/19tx9h1xktv4x/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-10T18:08:56Z",
+   "engagement": {
+    "points": 1,
+    "comments": 0
+   },
+   "tags": [],
+   "author": "OM75",
+   "context": "Musiker aus Regensburg, Deggendorf und Umgebung gesucht! 🎸",
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "post-6b44d8e69dc596a268",
+   "kind": "post",
+   "category": "concert",
+   "title": "Musiker aus Regensburg, Deggendorf und Umgebung gesucht! 🎸",
+   "excerpt": "Servus zusammen! Ich bin 22, studiere an der TH Deggendorf und spiele E-Gitarre. Ich würde gerne andere Musiker aus der Region kennenlernen, die Lust haben, gemeinsam Musik zu machen. Meine Lieblingsgenres sind Rock, Blues, Hard Rock und Heavy Metal, aber ich bin grundsätzlich auch für andere Musikrichtungen offen. Ob Jammen, eine Band gründen, Covers spielen oder einfach gemeinsam Spaß an der Musik haben – ich bin für alles offen. Es geht mir in erster …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yhnv5e/musiker_aus_regensburg_deggendorf_und_umgebung/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg",
+   "publishedAt": "2026-12-10T17:08:51Z",
+   "engagement": {
+    "points": 4,
+    "comments": 3
+   },
+   "tags": [
+    "Konzert",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "news-e04f6edf1396e40922",
+   "kind": "news",
+   "category": "culture",
+   "title": "Theater Regensburg: Auszeichnung für Regensburger Tenor Konstantin Igl",
+   "excerpt": "Meldung von Regensburger Nachrichten.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlVYY2M1SVVSS2R4dGt6S1gzb1VwalJMWVVjbW9pVWsxQThmMkJBQnZGbFA2SElmTnlNcjF6eWNxcTFLd3dhLVpESUhjc0pwZGZGSkNqT0FNYzJ4VW1VMzB2bk0tb3ViUVRzaHQzellpZ0tQdzE0bTI0LVA2YmFaOFgybmRpY1F5SVo3bTI4NE9jNER3eHlLTUVRd0xXZEdsN1RXeVd2YWs1d2xZamp3VjJFYktDcWliNVdPMHYtc0hVLXlnNGJycGdDSHh0Um8?oc=5",
+   "source": "news",
+   "sourceLabel": "Regensburger Nachrichten",
+   "publishedAt": "2026-12-09T12:00:00Z",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "news-2302239cc329c5d782",
+   "kind": "news",
+   "category": "culture",
+   "title": "Sehen ist nicht alles: Ausstellung im Blindeninstitut Regensburg macht Kunst fühlbar",
+   "excerpt": "Meldung von Wochenblatt.de.",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRlNxWGRJQ215M1FJREpXT1JxQ2plY1lYTUFwTlE1QS1KZzRKLWdSWS13UGhaZGZIdnRNU2hwVG80aGlfMDg2SmVuYU9WbXVnSWpqYzdoMHVORXlZaURSeWVtdnFaZUtzYUVwTFZyVEJ1UDhjRXM2RFVMMnR3ODFDQnBIbjVwWDFpLTZ2OG5MSU5TN3FIR2ZYQ3l2MXBVckNiUk5QdmRLUEpFekh6VlJLaWdHQnNEWkpnUDM3MFoyQnVEVEo4SGhmeDVBck5qbnJxeG9mTFBNNHNmSDBkUnJsZ3Bsbw?oc=5",
+   "source": "news",
+   "sourceLabel": "Wochenblatt.de",
+   "publishedAt": "2026-12-08T10:09:12Z",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "news-98038447e80006ba2a",
+   "kind": "news",
+   "category": "concert",
+   "title": "Harry Potter, Star Wars und James Bond: Dieses Konzert in Regensburg weckt Kinogefühle",
+   "excerpt": "Meldung von Mittelbayerische Zeitung.",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ1JoQ19XZW1VOTlzWGFkaVlWNDBETzVia25FVG5qMWsxS1Exd3R2SjI2QVdnYTN4R1Z0SE4zR1JXNHpLTERYekUtb3VjQmpybURrVWs4dWdWMGJZSWVnczlaYUxYNDJNejlKUGlFNFA2T1hMT19NNnhfc3VZLXMzcjVsbWN6ekxWOFNKYUhGY1pYS2x3RHY4eFF2QmxUNVVIc19ucTNaZW1VcjFGSmV2TG0wdkpuQWtOcm1xbjI5ZWJaNWJWTmZoYmhjYjlEZXdWWGZ4N1cwUzVXRHN5TnRFb2FNczVCdw?oc=5",
+   "source": "news",
+   "sourceLabel": "Mittelbayerische Zeitung",
+   "publishedAt": "2026-12-07T08:00:00Z",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-a8062e5eeba1719693",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Regensburg liebt Techno. Von den Kollektiven die grad schon genannt wurde. Gibt es am 19 auch das Weihnachten der Kollektive. Außerdem gibt es öfter mal Kooperationen normaler Läden wie Kafferösterei rehorik und Döner Zara mit diesen Kollektiven. CC2 hat auch recht viel Techno mit mehr Fokus auf Hardtechno und Schranz. Wobei da aber immer die gleichen Auflegen und die Meinung zu dem Besitzer auch gespalten ist. Aber Studiumort am Musikangebot auszuwählen ist eh fraglich imo.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tqk3cjqr1gl/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T23:57:08Z",
+   "engagement": {
+    "points": 2,
+    "comments": 0
+   },
+   "tags": [
+    "Techno",
+    "Konzert",
+    "Weihnacht"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-9129be6980dc7e8db7",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Hier sind ein paar Kollektive wo du mal reinhören solltest: Schauer, Triebwerk, Tanzdirektion Süd, Ach und Krach, Atzenstark, Veluna, Creators of Bass, Bassgestaltung, Bassfarm, Kunstverein Graz, Love selectors, Kle1nstadt Sound, patent, Good to be Cru, U\\_Kollektiv, Schall und Rauch",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tqjsgor6wpu/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T23:50:22Z",
+   "engagement": {
+    "points": 1,
+    "comments": 0
+   },
+   "tags": [
+    "Kultur"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-35d39bba64f055d4e1",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Studiere im ersten Semester in rgb, die Stadt ist Mega, es gibt einen technoclub der soll wohl ultra whack sein ich war bisher noch nicht dort. Ich selber komme aus München und fahre regelmäßig zum Feiern rüber. Ca 1,5 Stunden mit dem Zug is recht entspannt eigentlich. Es gibt auf jeden Fall auch in rgb ne Szene bin aber auch noch nicht dazu gekommen das auszuchecken aber im Sommer geht’s schon immer etwas dumm mit so Trance Events an der Donau und Locations etc. In München bist du mit bahni, Sonne, printhouse eig …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tq4wm33wfmq/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T18:16:39Z",
+   "engagement": {
+    "points": 0,
+    "comments": 0
+   },
+   "tags": [
+    "Techno",
+    "Party",
+    "Open Air"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-ae7cd833acc638e6e3",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Wohne seit ein paar Jahren nicht mehr dort und war eher auf Partys in Richtung Psytrance/DnB unterwegs als Techno, aber versuche mal die Frage zu beantworten: Clubkultur gab es dort kaum würde ich sagen, aber sobald man die jeweiligen Leute kennengelernt hatte, ging trotzdem viel (Raves draußen oder privat, Veranstaltungen von bestimmten Kollektiven in 2-3 Locations etc). Von Esslingen habe ich keine Ahnung",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tpzypym28mb/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T16:25:51Z",
+   "engagement": {
+    "points": 3,
+    "comments": 0
+   },
+   "tags": [
+    "Techno",
+    "Party"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-fc44aaad1fbe116f63",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Regensburg ist eine musikkulturelle Sackgasse. Ob Esslingen trotz der Nähe zu Stuttgart (oder gerade deswegen) eine Upgrade zu Regensburg wäre, bezweifle ich stark. Insofern... Prag, Berlin, München, Nürnberg, usw. sind halbwegs gut mit dem Zug erreichbar Wenn allerdings Techno so sehr dein Leben bestimmt, ziehe nach Leipzig oder erst recht nach Berlin.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tpz7ll3malf/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T16:08:58Z",
+   "engagement": {
+    "points": 8,
+    "comments": 0
+   },
+   "tags": [
+    "Techno",
+    "Konzert"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-9c2862d38a917438c4",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Regensburg born and raised. Es gibt kleine Gruppen die immer mal coole Events machen wie Paradies1 oder Schauer aber das war's auch. Ice nach Berlin sind 4h Ich würde dir empfehlen deinen Studienort nicht nach Techno auszusuchen...",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tpw3st5e49u/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T14:59:20Z",
+   "engagement": {
+    "points": 36,
+    "comments": 0
+   },
+   "tags": [
+    "Techno"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-a5f7d78578b86d1d37",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Technoszene Regensburg“",
+   "excerpt": "Es gibt manchmal in Regensburg auf dem ehemaligen Prinz Leopold Kasernen Gelände ein Rave von so einem Künstlerkollektiv: Schall und Rauch. War da ein zwei Mal, war ganz cool eigentlich. Würde dir aber generell Regensburg aufjefenfall empfehlen für ein Studium, vor allem in der sozialen Arbeit (Studiere ich auch aktuell im 3. Semester). Die Dotierenden sind hier top und kommen auch aktiv zur OTH um hier unterrichten zu dürfen. Und natürlich ist die Stadt auch mega cool zum feiern. Gibt viele Bars und viel Kultur. …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/19tpvyen3a80z/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-12-06T14:55:59Z",
+   "engagement": {
+    "points": 7,
+    "comments": 0
+   },
+   "tags": [
+    "Techno",
+    "Studenten"
+   ],
+   "author": "lamphish",
+   "context": "Technoszene Regensburg",
+   "firstSeenAt": "2026-12-20T21:27:32Z",
+   "isNew": true
+  },
+  {
+   "id": "post-5888c22787d58cccf7",
+   "kind": "post",
+   "category": "party",
+   "title": "Technoszene Regensburg",
+   "excerpt": "Hallo, ich stecke gerade etwas in einer Zwickmühle und zwar beginne ich zum kommenden Sommersemester mein Studium in der sozialen Arbeit und schwanke noch zwischen Esslingen und Regensburg. Was mir sehr am Herzen liegt sind raves, festivals und edm-Events im allgemeinen. Deswegen wäre meine Frage ob jemand Ahnung hat wie aktiv die bubble in Regensburg ist und ob auch Menschen zb nach München oder Nürnberg zum raven fahren was für mich auch voll fine wäre. …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1yebt1p/technoszene_regensburg/",
+   "source": "reddit",
+   "sourceLabel": "Reddit · last30days · r/Regensburg",
+   "publishedAt": "2026-12-06T14:50:51Z",
+   "engagement": {
+    "points": 10,
+    "comments": 12
+   },
+   "tags": [
+    "Techno",
+    "Fest"
+   ],
+   "alsoIn": [
+    "last30days · Reddit"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-68cfda897c17465401",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Silvesterparty in Regensburg“",
+   "excerpt": "War auch in München auch immer das beste Silvester.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1y8bqn2/silvesterparty_in_regensburg/19td9mau1igec/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-11-29T13:09:41Z",
+   "engagement": {
+    "points": 4,
+    "comments": 0
+   },
+   "tags": [
+    "Silvester"
+   ],
+   "author": "NonCredibleGenius",
+   "context": "Silvesterparty in Regensburg",
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "post-c08e444b52dc1650cb",
+   "kind": "post",
+   "category": "party",
+   "title": "Silvesterparty in Regensburg",
+   "excerpt": "Wo kann man als junger Mensch in Regensburg gut ins neue Jahr reinfeiern? Die meisten Google Vorschläge sind irgendwelche Fressorgien für Boomer.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1y8bqn2/silvesterparty_in_regensburg/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg",
+   "publishedAt": "2026-11-29T10:37:08Z",
+   "engagement": {
+    "points": 4,
+    "comments": 21
+   },
+   "tags": [
+    "Party",
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "comment-073d577072195c2842",
+   "kind": "comment",
+   "category": "community",
+   "title": "Tipp zu „Local restaurants & Christmas market“",
+   "excerpt": "Mein Umfeld ist der Ansicht das der Adventsmarkt bei Thurn und Taxis nicht mehr so toll sein soll. Die anderen sind aber jedenfalls schön mal darüber zu laufen. Zum Essen würde ich für Deutsch zum Hacker Pschorr empfehlen.",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1y4ac5j/local_restaurants_christmas_market/19t9s9zj44285/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg · Community-Antwort",
+   "publishedAt": "2026-11-27T14:19:30Z",
+   "engagement": {
+    "points": 2,
+    "comments": 0
+   },
+   "tags": [
+    "Konzert",
+    "Weihnacht"
+   ],
+   "author": "br4Inm4gIc",
+   "context": "Local restaurants & Christmas market",
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "post-2c51d7a7a64af8ac90",
+   "kind": "post",
+   "category": "culture",
+   "title": "Local restaurants & Christmas market",
+   "excerpt": "Hello, we are visiting Regensburg and would be glad for any suggestions where to grab some good local food, I found some suggestions online but seemed a bit like tourist traps so I would love some suggestions from locals! Also regarding Christmas market could someone tell me the difference between Romantischer Weihnachtsmarkt auf Schloss Thurn und Taxis and city markets on Neupfarrplatz and at Katharinenspital and perhaps which one is worth visiting more? …",
+   "url": "https://www.reddit.com/r/Regensburg/comments/1y4ac5j/local_restaurants_christmas_market/",
+   "source": "reddit",
+   "sourceLabel": "r/Regensburg",
+   "publishedAt": "2026-11-24T10:53:15Z",
+   "engagement": {
+    "points": 2,
+    "comments": 18
+   },
+   "tags": [
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  }
+ ],
+ "events": [
+  {
+   "id": "event-595f2426a62c738c8f",
+   "kind": "event",
+   "category": "culture",
+   "title": "DonauwelleComedy Queer Open Mic im Tiki Beat",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/donauwellecomedy-queer-open-mic-im-tiki-beat/100002003908560448",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-20T00:00:00Z",
+   "eventEnd": "2026-12-20T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Comedy",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-2c2fee3ebdf8dfbd33",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Weihnachtsklassiker",
+   "excerpt": "⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik der Weihnachtsklassiker im Schein von tausenden Kerzen! Dieses Kon",
+   "url": "https://allevents.in/regensburg/candlelight-weihnachtsklassiker/2700030035676749",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-20T00:00:00Z",
+   "eventEnd": "2026-12-20T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Herzogssaal, Domplatz 3, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-1f5987dc924d7be02c",
+   "kind": "event",
+   "category": "culture",
+   "title": "9. Regensburger Weihnachtssingen",
+   "excerpt": "Das 9. Regensburger Weihnachtssingen 🔥 Der Termin steht bereits für das nächste Regensburger Weihnachtssingen fest: ❗Sonntag, 20. Dezember 2026 um 18 Uhr ❗ Wir freuen uns bereits jetzt und arbeiten natürlich schon daran, einen weiteren unvergesslichen A",
+   "url": "https://allevents.in/regensburg/9-regensburger-weihnachtssingen/200029755230409",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-20T00:00:00Z",
+   "eventEnd": "2026-12-20T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Weihnacht",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-abb9b42427f4147352",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Christmas Movie Soundtracks",
+   "excerpt": "👉 Tickets https://tinyurl.com/ybcs6x4w ⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik von Christmas Movie Soundt",
+   "url": "https://allevents.in/regensburg/candlelight-christmas-movie-soundtracks-regensburg/200030749896218",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-20T00:00:00Z",
+   "eventEnd": "2026-12-20T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Herzogssaal, Domplatz 3, Regensburg, Domplatz 3, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-d3ad20003b548f2fde",
+   "kind": "event",
+   "category": "culture",
+   "title": "The Sarahbanda mit Sarah Willis (Horn)",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/the-sarahbanda-mit-sarah-willis-horn/200030909428600",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-21T00:00:00Z",
+   "eventEnd": "2026-12-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Universität Regensburg - Audimax, Universitätsstraße 31, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-b4011decdf12b4393c",
+   "kind": "event",
+   "category": "concert",
+   "title": "WEIHNACHTSZUSATZKONZERT mit Zwoa Achter'l-bitte! am HAIDPLATZ REGENSBURG",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/weihnachtszusatzkonzert-mit-zwoa-achterl-bitte-am-haidplatz-regensburg/200031244593528",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-22T00:00:00Z",
+   "eventEnd": "2026-12-22T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Haidplatz, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-7d535406c1ab8f6109",
+   "kind": "event",
+   "category": "culture",
+   "title": "ROMEO, JULIA & | Tanzabend von Dan Pelleg und Marko E. Weigert",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/romeo-julia-and-tanzabend-von-dan-pelleg-und-marko-e-weigert/200031069669245",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-22T00:00:00Z",
+   "eventEnd": "2026-12-22T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Bismarckplatz 7, 93047 Regensburg, Germany, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-1476955061d636e39b",
+   "kind": "event",
+   "category": "party",
+   "title": "SalsaBachata Party | 2 Areas",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party"
+   ],
+   "firstSeenAt": "2026-12-20T21:30:57Z",
+   "isNew": true
+  },
+  {
+   "id": "event-8141caeb6e241d6ca9",
+   "kind": "event",
+   "category": "concert",
+   "title": "DJ TANITH/BERLIN @BUNKER X-MAS RAVE",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/dj-tanith-berlin-bunker-x-mas-rave/200030909430912",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Domplatz 3, 93047 Regensburg, Deutschland",
+   "engagement": {},
+   "tags": [
+    "Techno"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-480d1b8605e4d79675",
+   "kind": "event",
+   "category": "party",
+   "title": "RUSSIAN X-MAS ❆ Regensburg",
+   "excerpt": "➠ RUSSIAN X-MAS | SPECIAL EDITION 🎅🏻 ➠ SAMSTAG, 26. DEZ 2026 x REGENSBURG ✨ 🎄 WEIHNACHTEN IST NOCH LANGE NICHT VORBEI! 🔥 Am zweiten Weihnachtsfeiertag erwartet euch im Club LOU ein ganz besonderes X-MAS SPECIAL von SOYUZ EVENTS! Zum Jahresende verwande",
+   "url": "https://allevents.in/regensburg/russian-x-mas-❆-regensburg/200031131778028",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "LOU., Schottenstraße 4,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-221d94348412c9369f",
+   "kind": "event",
+   "category": "concert",
+   "title": "HEAVYSAURUS - \"METAL TOUR 2026\"",
+   "excerpt": "Dino-Metal für die ganze Familie! Vom Kinderzimmer bis aufs legendäre Wacken Open Air, vom Familienausflug bis zur Festivalbühne, von kleinen Clubs bis zu großen Hallen – HEAVYSAURUS spielen echten Metal für Groß und Klein. Vier Dinosaurier und ein Drach",
+   "url": "https://allevents.in/regensburg/heavysaurus-metal-tour-2026/200029338846849",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-26T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Airport Obertraubling, Ernst-Frenzel-Straße 16, 93083 Obertraubling, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Konzert",
+    "Fest"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-c5feb2858bc7acb288",
+   "kind": "event",
+   "category": "culture",
+   "title": "DonauwelleComedy Open Mic im Tiki Beat",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-27T00:00:00Z",
+   "eventEnd": "2026-12-27T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Comedy",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:30:57Z",
+   "isNew": true
+  },
+  {
+   "id": "event-0d10e38cb0e33afc96",
+   "kind": "event",
+   "category": "party",
+   "title": "Happy New Year!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/happy-new-year/200031159518759",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-28T00:00:00Z",
+   "eventEnd": "2026-12-28T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-61334798f3cbc1120a",
+   "kind": "event",
+   "category": "concert",
+   "title": "Monika Roscher Bigband 2026",
+   "excerpt": "\"Ein Gesamtkunstwerk\", attestierte die Süddeutsche Zeitung, eine Mischung aus \"Miles Davis und Meshuggah, Zappa und Zorn\" schrieb Laut.de über die wilde Münchner Großformation zwischen Math-Jazz, Avant-Pop und Prog. Für ihr letztes Album Witchy Activities",
+   "url": "https://allevents.in/regensburg/monika-roscher-bigband-2026/200030441479825",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-28T00:00:00Z",
+   "eventEnd": "2026-12-28T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Jazzclub Regensburg e.V., Bertoldstraße 9,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-e01e899d3807c817dd",
+   "kind": "event",
+   "category": "party",
+   "title": "Pink Haus Silvester Rave",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/pink-haus-silvester-rave/100002004856992233",
+   "source": "events",
+   "sourceLabel": "AllEvents · Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2027-01-01T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Alte Mälzerei, Galgenbergstraße 20, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Techno",
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-2cfed7573bb285ab0b",
+   "kind": "event",
+   "category": "party",
+   "title": "Silvester im Di Nero",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/silvester-im-di-nero/200031059897826",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-f96d03c97fc812d938",
+   "kind": "event",
+   "category": "party",
+   "title": "Silvestergala 2026 im Dechbettener Hof",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/silvestergala-2026-im-dechbettener-hof/200030886920432",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2027-01-01T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Dechbetten 11, 93051 Regensburg, Germany, Dechbetten 11, 93051 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-d5a5bd5855d86ecf19",
+   "kind": "event",
+   "category": "party",
+   "title": "Szilveszteri party",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/szilveszteri-party/200031069133522",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Gaststätte im Sportpark Schwabelweis, Donaustauferstraße 260,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Open Air",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-a39894b65d1f3b0c68",
+   "kind": "event",
+   "category": "party",
+   "title": "Ohne Voranmeldung! Silvesterparty im MAX",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/ohne-voranmeldung-silvesterparty-im-max/200031107796449",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "MAX Club, Regensburger Straße 25, 93142 Maxhütte-Haidhof, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-bd67131cea7345d188",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Das Beste der 80er",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-das-beste-der-80er/2700030035677721",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-02T00:00:00Z",
+   "eventEnd": "2027-01-02T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-7cd6f60a921f3f2a9f",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Tribut an Hans Zimmer",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-tribut-an-hans-zimmer/2700030035677926",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-02T00:00:00Z",
+   "eventEnd": "2027-01-02T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-5bc6ca4671770b2043",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Ed Sheeran & Coldplay",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-ed-sheeran-and-coldplay/2700030035676442",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-8846881d9736ee4de8",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Queen vs. ABBA",
+   "excerpt": "⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik von Queen vs. ABBA im Schein tausender Kerzen! Es spielt ein Strei",
+   "url": "https://allevents.in/regensburg/candlelight-queen-vs-abba/2700030035677057",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-d73506c0fe49c385d1",
+   "kind": "event",
+   "category": "culture",
+   "title": "Regensburgs großes Speed Dating Event",
+   "excerpt": "Du lernst beim Speed Dating bis zu 10 Singles in einem Gespräch kennen. Jedes Speed Dating wird von einem unserere Love Angels moderiert.About this EventTriff viele neue Singles in Regensburg bei einem unserer Speed",
+   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
+   "source": "events",
+   "sourceLabel": "AllEvents · Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-0148054beeaa332b8e",
+   "kind": "event",
+   "category": "concert",
+   "title": "MYLO IS BACK mit DJ Tom Larusso - Di.05.01.27",
+   "excerpt": "MYLO IS BACK – DIE REVIVAL PARTY! 🔥 ❤️ WISST IHR NOCH? DIE GUTE ALTE MYLO-ZEIT! ❤️ Die legendären Ü30-Partys, die weit über Regensburg hinaus bekannt waren! 🥳 🎶 Der beste Sound! 💃 Die beste Stimmung! 🕺 Die besten Partypeople! 🍾 Und Nächte, die man nie",
+   "url": "https://allevents.in/regensburg/mylo-is-back-mit-dj-tom-larusso-di050127/200031066472324",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-05T00:00:00Z",
+   "eventEnd": "2027-01-05T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-47b83fa6048326cc4d",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Tribut an Taylor Swift",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-tribut-an-taylor-swift/2700030035676647",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-08T00:00:00Z",
+   "eventEnd": "2027-01-08T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-00036cf6b093dc72f9",
+   "kind": "event",
+   "category": "concert",
+   "title": "Candlelight: Rock-Hits",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-rock-hits/2700030035677159",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-08T00:00:00Z",
+   "eventEnd": "2027-01-08T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-f43ff33a029e9749e3",
+   "kind": "event",
+   "category": "culture",
+   "title": "It´s a Menz´World - die late Night Show der Kapelle Josef Menzl",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/it´s-a-menz´world-die-late-night-show-der-kapelle-josef-menzl/200030456196351",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-08T00:00:00Z",
+   "eventEnd": "2027-01-08T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Staatstheater Regensburg, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-3e35ed949c85baf910",
+   "kind": "event",
+   "category": "culture",
+   "title": "Annis wilde Tierabenteuer",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/annis-wilde-tierabenteuer-regensburg/200030395825627",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-09T00:00:00Z",
+   "eventEnd": "2027-01-09T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Auditorium Maximum, Universitätsstraße 31,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-32746c17d9a6c08d0e",
+   "kind": "event",
+   "category": "culture",
+   "title": "Wintec Autoglas Bananenflanker Budenzauber 2027",
+   "excerpt": "Im Januar 2027 steigt wieder der mittlerweile schon traditionelle Wintec Autoglas Bananenflanker Budenzauber in der das.Stadtwerk Donau-Arena in Regensburg. Rund 100 ehemalige Fußball-Bundesligastars schnüren ihre Stiefel im Rahmen des größten Hallenturni",
+   "url": "https://allevents.in/regensburg/wintec-autoglas-bananenflanker-budenzauber-2027/200031237001659",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-09T00:00:00Z",
+   "eventEnd": "2027-01-09T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Open Air",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-5c122b7d56050cb828",
+   "kind": "event",
+   "category": "culture",
+   "title": "It´s a Menz´World - die Latenight-Show der Kapelle Josef Menzl",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/it´s-a-menz´world-die-latenight-show-der-kapelle-josef-menzl/200030534499332",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-10T00:00:00Z",
+   "eventEnd": "2027-01-10T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Staatstheater Regensburg, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-3af19c0671871879e0",
+   "kind": "event",
+   "category": "culture",
+   "title": "HORSCH Seminar in Schwandorf 2027",
+   "excerpt": "Acker- und Pflanzenbau unter Druck: Mit klugen Strategien gegen die Herausforderungen",
+   "url": "https://www.eventbrite.de/e/horsch-seminar-in-schwandorf-2027-tickets-2006059638380",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-13T00:00:00Z",
+   "eventEnd": "2027-01-13T23:59:00Z",
+   "dateOnly": true,
+   "venue": "HORSCH Maschinen SE & Co. KG, Sitzenhof 1, 92421, Schwandorf",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-dcd702a3971f4c5e22",
+   "kind": "event",
+   "category": "culture",
+   "title": "Ringlstetter",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/ringlstetter-in-regensburg/3300030322536048",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Auditorium Maximum",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-6ba8f88eb154717e68",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Tribut an Linkin Park",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-tribut-an-linkin-park/200031225081132",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Niedermünsterkirche, Niedermünstergasse 6, Regensburg, 93047, Regensburg, DE, Niedermünstergasse 6, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-392d24847d9b8747c6",
+   "kind": "event",
+   "category": "culture",
+   "title": "Physiotherapie meets Orthopädie – Oberwiesenthal 2027.",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/physiotherapie-meets-orthopädie-oberwiesenthal-2027/200031148956004",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-16T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Paracelsusstraße 2, 93053 Regensburg, Germany, Paracelsusstraße 2, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-20T21:30:57Z",
+   "isNew": true
+  },
+  {
+   "id": "event-f2e068905455e88939",
+   "kind": "event",
+   "category": "party",
+   "title": "NEW YEARS BASH VOL.4 presented by MYSTERICA - Support: Burden of Life",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/new-years-bash-vol4-presented-by-mysterica-support-burden-of-life/200029484939945",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-16T00:00:00Z",
+   "eventEnd": "2027-01-16T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Airport Obertraubling, Ernst-Frenzel-Str. 16,Obertraubling, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-5ab4b8fa8b91ca5f70",
+   "kind": "event",
+   "category": "culture",
+   "title": "MARTIN FRANK",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/martin-frank-regensburg/200029359329337",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-16T00:00:00Z",
+   "eventEnd": "2027-01-16T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donau-Arena, Walhalla Allee 22,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-bd8c4b0faf94a99e5d",
+   "kind": "event",
+   "category": "culture",
+   "title": "Pecha Kucha Regensburg #37",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/pecha-kucha-regensburg-37/200031244594228",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-20T00:00:00Z",
+   "eventEnd": "2027-01-20T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Ostentor Kino, Adolf-Schmetzer-Str. 5,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-4078247ff48b2c6685",
+   "kind": "event",
+   "category": "culture",
+   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Michael Mauerer",
+   "excerpt": "Am Donnerstag, 21.01.2027, findet unser nächster Unternehmer:DIALOG wieder im Sorat Insel Hotel in Regensburg statt.",
+   "url": "https://www.eventbrite.de/e/bvmid-unternehmerdialog-mit-einem-powervortrag-von-michael-mauerer-tickets-2005266785937",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-21T00:00:00Z",
+   "eventEnd": "2027-01-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, 93059, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-4d2e9ca8e7d3e4bb84",
+   "kind": "event",
+   "category": "culture",
+   "title": "Female Business Meetup Regensburg",
+   "excerpt": "Bist du selbständig und willst dich mit gleichgesinnten Frauen aus deinem Umkreis vernetzen?",
+   "url": "https://www.eventbrite.de/e/female-business-meetup-regensburg-tickets-2005780462357",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-21T00:00:00Z",
+   "eventEnd": "2027-01-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "nineOfive Regensburg, Babostraße 113, 93055, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-dd596d25ac3fce668f",
+   "kind": "event",
+   "category": "party",
+   "title": "ZUSATZTERMIN - Die große Schlager Bootsparty auf der Donau @ Regensburg",
+   "excerpt": "🚨🚢 REGENSBURG, IHR SEID DER WAHNSINN! 🤯🎉 Unsere große SCHLAGER-BOOTSPARTY am Samstag, 23. Januar 2027, ist nach nur zwei Wochen bereits ausverkauft! 🥳 DESHALB LEGEN WIR NOCH EINEN DRAUF! 💥 🎉 NEUER ZUSATZTERMIN: FREITAG, 22.01.2027! 🎉 ━━━━━━━━━━━━━━━━",
+   "url": "https://allevents.in/regensburg/zusatztermin-die-große-schlager-bootsparty-auf-der-donau-regensburg/200030960003509",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-22T00:00:00Z",
+   "eventEnd": "2027-01-22T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donaumarkt 5, 93047 Regensburg, Deutschland",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-68ca259355f88f57e2",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Coldplay vs. Imagine Dragons",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-coldplay-vs-imagine-dragons/2700030299695901",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-23T00:00:00Z",
+   "eventEnd": "2027-01-23T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Herzogssaal, Domplatz 3, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-79ed9a1aef9f73538c",
+   "kind": "event",
+   "category": "culture",
+   "title": "Rolf Miller - \"Ich sag Nix\"",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/rolf-miller-ich-sag-nix/200031174692523",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-23T00:00:00Z",
+   "eventEnd": "2027-01-23T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Airport Obertraubling, Ernst-Frenzel-Straße 16, 93083 Obertraubling, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-05386fe32e5de42391",
+   "kind": "event",
+   "category": "culture",
+   "title": "Elektronische Modulationsfrequenzen XI",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/elektronische-modulationsfrequenzen-xi/200031229930633",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-23T00:00:00Z",
+   "eventEnd": "2027-01-23T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kulturzentrum Alte Mälzerei - UG, Galgenbergstraße 20, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-28f1c11435a01355df",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Disney Journeys",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-disney-journeys/2700031044375334",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-29T00:00:00Z",
+   "eventEnd": "2027-02-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-92bca96311e3a45b65",
+   "kind": "event",
+   "category": "culture",
+   "title": "mamagehttanzen 2027",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/mamagehttanzen-2027-in-regensburg/200030886916117",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-30T00:00:00Z",
+   "eventEnd": "2027-01-30T23:59:00Z",
+   "dateOnly": true,
+   "venue": "HEART Regensburg, St.-Peters-Weg 15,Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-05dd47807617d70996",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Mozart & Beethoven",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-mozart-and-beethoven/2700030035678131",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-31T00:00:00Z",
+   "eventEnd": "2027-01-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-dbb3657dd135f5b250",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "das Stadtwerk.Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": true
+  },
+  {
+   "id": "event-2ce18dd6094338d082",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar Regensburg Tickets",
+   "excerpt": "Manowar at Donau Arena",
+   "url": "https://allevents.in/regensburg/manowar-regensburg-tickets/100029435349519",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  }
+ ],
+ "channels": [
+  {
+   "name": "Stadtpuls",
+   "url": "https://www.stadtpuls.app/",
+   "description": "Regensburger Event-App – wird in der Community empfohlen."
+  },
+  {
+   "name": "Regensburg ❤️ · WhatsApp-Kanal",
+   "url": "https://whatsapp.com/channel/0029VbAZLzD9Bb686BkvDo1m",
+   "description": "Veranstaltungstipps und Nachrichten, betrieben von Regensburg-Podcast."
+  },
+  {
+   "name": "Schauer Kollektiv · Instagram",
+   "url": "https://www.instagram.com/schauer____/",
+   "description": "Lokales Kollektiv mit Techno- und Clubnächten."
+  },
+  {
+   "name": "Stadtpuls · Instagram",
+   "url": "https://www.instagram.com/stadtpuls.regensburg/",
+   "description": "Event-Hinweise der Stadtpuls-Redaktion."
+  }
+ ]
+}

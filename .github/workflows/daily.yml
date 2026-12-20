@@ -1,0 +1,82 @@
+name: Täglich neue Regensburg-Fundstücke
+
+on:
+  schedule:
+    # Einmal täglich, kurz nach 05:00 Uhr deutscher Zeit.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "web/data/**"
+      - "README.md"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Projekt holen
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kostenlose Werkzeuge für last30days installieren
+        run: python -m pip install --disable-pip-version-check --no-cache-dir yt-dlp curl_cffi
+
+      - name: Geprüfte last30days-Version holen
+        run: |
+          mkdir -p .runtime/last30days-cache .runtime/last30days-config .runtime/last30days-out
+          git init .runtime/last30days
+          git -C .runtime/last30days remote add origin https://github.com/mvanhorn/last30days-skill.git
+          git -C .runtime/last30days fetch --depth 1 origin 827d1080b3dfde26158dc8705176d3dfbef8061c
+          git -C .runtime/last30days checkout --detach FETCH_HEAD
+
+      - name: Tägliche Fundstücke sammeln
+        env:
+          LAST30DAYS_ROOT: ${{ github.workspace }}/.runtime/last30days
+        run: python -X utf8 collector/collect.py --web-dir web --runtime .runtime
+
+      - name: Datenstand vor Veröffentlichung prüfen
+        run: python collector/validate.py web/data/pulse.json
+
+      - name: Tagesstand im Repository sichern
+        shell: bash
+        run: |
+          git config user.name "Regensburg Pulse Automatik"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/pulse.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderung am Datenstand."
+          else
+            git commit -m "chore: Tagesstand $(date -u +%F)"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: GitHub Pages vorbereiten
+        uses: actions/configure-pages@v5
+
+      - name: Seite als Artefakt packen
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+      - name: Kostenlos auf GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
