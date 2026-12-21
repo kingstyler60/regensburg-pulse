@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-20T21:37:54Z",
+ "generatedAt": "2026-12-21T11:52:00Z",
  "windowDays": 30,
  "stats": {
   "items": 22,
-  "events": 45,
-  "new": 67,
+  "events": 46,
+  "new": 68,
   "sourcesOk": 4,
   "sourcesTotal": 4
  },
@@ -20,8 +20,8 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 45 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 45
+   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 46
   },
   {
    "id": "news",
@@ -66,6 +66,23 @@
   ]
  },
  "items": [
+  {
+   "id": "news-eb566ef1a3805b09c5",
+   "kind": "news",
+   "category": "concert",
+   "title": "Konzert der Mädchenkantorei der Regensburger Musikhochschule in Kirchenlaibach",
+   "excerpt": "Meldung von Der Neue Wiesentbote.",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnBlS2hkSUlEbXJKMVRSaEpkMXdqcnRiQVNacHhXdjF0YUE1VEhUcEw1eGFlU0dMaVJxTUMtaUVra2MzYjczZWlrRHFhbDNLeFZKb0VEelppalBSWGswTHRsRlZ3eDlWRFN3Zy1JWEhiNmgtSDI5XzV3dlBEQ1RjLXBjWF9EMjN1Q3Vubk56ODZSTlk0Y09CZ1BqNHdCaG1WNEJuNEdYUVVCaEhTNXVLSmd3NGhyRlJWQmc?oc=5",
+   "source": "news",
+   "sourceLabel": "Der Neue Wiesentbote",
+   "publishedAt": "2026-12-17T20:12:52Z",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
+   "isNew": true
+  },
   {
    "id": "news-0dd3e84bf4f3dd872d",
    "kind": "news",
@@ -230,24 +247,6 @@
    "publishedAt": "2026-12-08T10:09:12Z",
    "engagement": {},
    "tags": [
-    "Kultur"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "news-98038447e80006ba2a",
-   "kind": "news",
-   "category": "concert",
-   "title": "Harry Potter, Star Wars und James Bond: Dieses Konzert in Regensburg weckt Kinogefühle",
-   "excerpt": "Meldung von Mittelbayerische Zeitung.",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ1JoQ19XZW1VOTlzWGFkaVlWNDBETzVia25FVG5qMWsxS1Exd3R2SjI2QVdnYTN4R1Z0SE4zR1JXNHpLTERYekUtb3VjQmpybURrVWs4dWdWMGJZSWVnczlaYUxYNDJNejlKUGlFNFA2T1hMT19NNnhfc3VZLXMzcjVsbWN6ekxWOFNKYUhGY1pYS2x3RHY4eFF2QmxUNVVIc19ucTNaZW1VcjFGSmV2TG0wdkpuQWtOcm1xbjI5ZWJaNWJWTmZoYmhjYjlEZXdWWGZ4N1cwUzVXRHN5TnRFb2FNczVCdw?oc=5",
-   "source": "news",
-   "sourceLabel": "Mittelbayerische Zeitung",
-   "publishedAt": "2026-12-07T08:00:00Z",
-   "engagement": {},
-   "tags": [
-    "Konzert",
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
@@ -527,29 +526,6 @@
  ],
  "events": [
   {
-   "id": "event-595f2426a62c738c8f",
-   "kind": "event",
-   "category": "culture",
-   "title": "DonauwelleComedy Queer Open Mic im Tiki Beat",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/donauwellecomedy-queer-open-mic-im-tiki-beat/100002003908560448",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-20T00:00:00Z",
-   "eventEnd": "2026-12-20T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Comedy",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
    "id": "event-2c2fee3ebdf8dfbd33",
    "kind": "event",
    "category": "culture",
@@ -560,7 +536,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-20T00:00:00Z",
-   "eventEnd": "2026-12-20T23:59:00Z",
+   "eventEnd": "2026-12-22T00:00:00Z",
    "dateOnly": true,
    "venue": "Herzogssaal, Domplatz 3, Regensburg// 93047, Regensburg",
    "engagement": {},
@@ -569,49 +545,6 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-1f5987dc924d7be02c",
-   "kind": "event",
-   "category": "culture",
-   "title": "9. Regensburger Weihnachtssingen",
-   "excerpt": "Das 9. Regensburger Weihnachtssingen 🔥 Der Termin steht bereits für das nächste Regensburger Weihnachtssingen fest: ❗Sonntag, 20. Dezember 2026 um 18 Uhr ❗ Wir freuen uns bereits jetzt und arbeiten natürlich schon daran, einen weiteren unvergesslichen A",
-   "url": "https://allevents.in/regensburg/9-regensburger-weihnachtssingen/200029755230409",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-20T00:00:00Z",
-   "eventEnd": "2026-12-20T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Weihnacht",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-abb9b42427f4147352",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Christmas Movie Soundtracks",
-   "excerpt": "👉 Tickets https://tinyurl.com/ybcs6x4w ⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik von Christmas Movie Soundt",
-   "url": "https://allevents.in/regensburg/candlelight-christmas-movie-soundtracks-regensburg/200030749896218",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-20T00:00:00Z",
-   "eventEnd": "2026-12-20T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Herzogssaal, Domplatz 3, Regensburg, Domplatz 3, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": true
   },
   {
@@ -680,6 +613,28 @@
    "isNew": true
   },
   {
+   "id": "event-75d3586895d161b4d8",
+   "kind": "event",
+   "category": "party",
+   "title": "Salsa Cubana & Rueda Weihnachtsspecial & Weihnachtsfeier - Tanzen für den Guten Zweck",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/salsa-cubana-and-rueda-weihnachtsspecial-and-weihnachtsfeier-tanzen-für-den-guten-zweck/200030852937824",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-22T00:00:00Z",
+   "eventEnd": "2026-12-22T23:59:00Z",
+   "dateOnly": true,
+   "venue": "SG Walhalla, Am Holzhof 1, 93059 Regensburg, Glasbläserstraße 3, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur",
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
+   "isNew": true
+  },
+  {
    "id": "event-1640a14f1609f3aeed",
    "kind": "event",
    "category": "culture",
@@ -698,6 +653,27 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:35:10Z",
+   "isNew": true
+  },
+  {
+   "id": "event-1476955061d636e39b",
+   "kind": "event",
+   "category": "party",
+   "title": "SalsaBachata Party | 2 Areas",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party"
+   ],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
    "isNew": true
   },
   {
@@ -764,6 +740,29 @@
     "Fest"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-c5feb2858bc7acb288",
+   "kind": "event",
+   "category": "culture",
+   "title": "DonauwelleComedy Open Mic im Tiki Beat",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-27T00:00:00Z",
+   "eventEnd": "2026-12-27T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Comedy",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
    "isNew": true
   },
   {
@@ -976,25 +975,6 @@
    "isNew": true
   },
   {
-   "id": "event-d73506c0fe49c385d1",
-   "kind": "event",
-   "category": "culture",
-   "title": "Regensburgs großes Speed Dating Event",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
    "id": "event-8846881d9736ee4de8",
    "kind": "event",
    "category": "culture",
@@ -1017,11 +997,30 @@
    "isNew": true
   },
   {
+   "id": "event-d73506c0fe49c385d1",
+   "kind": "event",
+   "category": "culture",
+   "title": "Regensburgs großes Speed Dating Event",
+   "excerpt": "Du lernst beim Speed Dating bis zu 10 Singles in einem Gespräch kennen. Jedes Speed Dating wird von einem unserere Love Angels moderiert.About this EventTriff viele neue Singles in Regensburg bei einem unserer Speed",
+   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
    "id": "event-0148054beeaa332b8e",
    "kind": "event",
    "category": "concert",
    "title": "MYLO IS BACK mit DJ Tom Larusso - Di.05.01.27",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "MYLO IS BACK – DIE REVIVAL PARTY! 🔥 ❤️ WISST IHR NOCH? DIE GUTE ALTE MYLO-ZEIT! ❤️ Die legendären Ü30-Partys, die weit über Regensburg hinaus bekannt waren! 🥳 🎶 Der beste Sound! 💃 Die beste Stimmung! 🕺 Die besten Partypeople! 🍾 Und Nächte, die man nie",
    "url": "https://allevents.in/regensburg/mylo-is-back-mit-dj-tom-larusso-di050127/200031066472324",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -1031,7 +1030,9 @@
    "dateOnly": true,
    "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
-   "tags": [],
+   "tags": [
+    "Party"
+   ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": true
   },
@@ -1161,25 +1162,6 @@
    "isNew": true
   },
   {
-   "id": "event-dcd702a3971f4c5e22",
-   "kind": "event",
-   "category": "culture",
-   "title": "Ringlstetter",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/ringlstetter-in-regensburg/3300030322536048",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-15T00:00:00Z",
-   "eventEnd": "2027-01-15T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Auditorium Maximum",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
-  },
-  {
    "id": "event-6ba8f88eb154717e68",
    "kind": "event",
    "category": "culture",
@@ -1196,6 +1178,48 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-392d24847d9b8747c6",
+   "kind": "event",
+   "category": "culture",
+   "title": "Physiotherapie meets Orthopädie – Oberwiesenthal 2027.",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/physiotherapie-meets-orthopädie-oberwiesenthal-2027/200031148956004",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-16T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Paracelsusstraße 2, 93053 Regensburg, Germany, Paracelsusstraße 2, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
+   "isNew": true
+  },
+  {
+   "id": "event-dcd702a3971f4c5e22",
+   "kind": "event",
+   "category": "culture",
+   "title": "Ringlstetter",
+   "excerpt": "🎶 Don't Miss Ringlstetter Live in Regensburg on Friday, January 15, 2027! 🎶 Are you ready to experience Ringlstetter like never before? With chart-topping hits like popular hits and 11K+ devoted fans, Ringls",
+   "url": "https://allevents.in/regensburg/ringlstetter-in-regensburg/3300030322536048",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Auditorium Maximum",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": true
   },
   {
@@ -1258,25 +1282,6 @@
    "tags": [
     "Kultur"
    ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-4d2e9ca8e7d3e4bb84",
-   "kind": "event",
-   "category": "culture",
-   "title": "Female Business Meetup Regensburg",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-21T00:00:00Z",
-   "eventEnd": "2027-01-21T23:59:00Z",
-   "dateOnly": true,
-   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
-   "engagement": {},
-   "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": true
   },
@@ -1458,6 +1463,25 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": true
+  },
+  {
+   "id": "event-687186bf4d2d35e6c6",
+   "kind": "event",
+   "category": "culture",
+   "title": "Mit Gold das Vermögen langfristig vor Kaufkraftverlust schützen",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/mit-gold-das-vermögen-langfristig-vor-kaufkraftverlust-schützen/100002003193567886",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-04T00:00:00Z",
+   "eventEnd": "2027-02-04T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Novotel Regensburg Zentrum, Landshuter Straße 27, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-21T11:52:00Z",
    "isNew": true
   }
  ],
