@@ -1,27 +1,27 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-21T11:52:00Z",
+ "generatedAt": "2026-12-22T11:39:27Z",
  "windowDays": 30,
  "stats": {
-  "items": 22,
-  "events": 46,
-  "new": 68,
-  "sourcesOk": 4,
+  "items": 23,
+  "events": 44,
+  "new": 13,
+  "sourcesOk": 3,
   "sourcesTotal": 4
  },
  "sources": [
   {
    "id": "reddit",
-   "ok": true,
-   "detail": "61 Beiträge im 30-Tage-Fenster · 5 Themen + 11 Community-Tipps",
-   "count": 16
+   "ok": false,
+   "detail": "Arctic Shift nicht erreichbar: HTTPError: HTTP Error 500: Internal Server Error",
+   "count": 0
   },
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 46
+   "detail": "AllEvents: 44 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 44
   },
   {
    "id": "news",
@@ -48,39 +48,61 @@
    {
     "query": "Regensburg Party",
     "ok": true,
-    "resultCount": 11,
-    "relevantCount": 1
+    "resultCount": 6,
+    "relevantCount": 0
    },
    {
     "query": "Regensburg Techno",
     "ok": true,
-    "resultCount": 9,
-    "relevantCount": 1
+    "resultCount": 4,
+    "relevantCount": 0
    },
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 6,
+    "resultCount": 2,
     "relevantCount": 1
    }
   ]
  },
  "items": [
   {
-   "id": "news-eb566ef1a3805b09c5",
+   "id": "news-6b63ae838625d76bc4",
    "kind": "news",
-   "category": "concert",
-   "title": "Konzert der Mädchenkantorei der Regensburger Musikhochschule in Kirchenlaibach",
-   "excerpt": "Meldung von Der Neue Wiesentbote.",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnBlS2hkSUlEbXJKMVRSaEpkMXdqcnRiQVNacHhXdjF0YUE1VEhUcEw1eGFlU0dMaVJxTUMtaUVra2MzYjczZWlrRHFhbDNLeFZKb0VEelppalBSWGswTHRsRlZ3eDlWRFN3Zy1JWEhiNmgtSDI5XzV3dlBEQ1RjLXBjWF9EMjN1Q3Vubk56ODZSTlk0Y09CZ1BqNHdCaG1WNEJuNEdYUVVCaEhTNXVLSmd3NGhyRlJWQmc?oc=5",
+   "category": "culture",
+   "title": "Weihnachtssingen in Regensburg: 300 Künstler stehen für „Franzi“ auf der Bühne",
+   "excerpt": "Meldung von Mittelbayerische Zeitung.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdktlMFYwdGRrNGZ4U2hEN2xuZUNCdVNvand0SWxHOTFmQ3paUnQ3SHhfLWRPTDZrOTRXRkpJZG1pU3k0WlJyTjZjTnRleWVXbFF5bHVSWjUyQ2NEV05zZWRQUmVkMzZpSDVUYUVJVVg0SjhQSkFCZmlGNzF3ZDJ3TXItSVFUcVlNXzBxSnQ2ckVweU02cWU0anZSWFlFT0tTSG9xVXNiaVotRU1rRF9xM3hxWFlJTmJJNnFmV0MyOVZKM3ZKc05xV2lUakUyNzQtcUQxb0VBekNlWWU2?oc=5",
    "source": "news",
-   "sourceLabel": "Der Neue Wiesentbote",
-   "publishedAt": "2026-12-17T20:12:52Z",
+   "sourceLabel": "Mittelbayerische Zeitung",
+   "publishedAt": "2026-12-21T16:02:20Z",
    "engagement": {},
+   "tags": [
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
+   "isNew": true
+  },
+  {
+   "id": "video-1b4a1d982f0178d479",
+   "kind": "video",
+   "category": "concert",
+   "title": "Songslam Regensburg, Alte Mälzerei, 10.12.26, Teil 1",
+   "excerpt": "Songslam Regensburg, Alte Mälzerei, 10.12.26, Teil 1 Mein Auftritt beim Songslam, der gleichzeitig mein erster Liveauftritt mit meiner Musik war. #singersongwriter #heimatsound #akustik #bayerisch #ersterliveauftritt #akustikpop #cd #livemusik #mundart #mundartmusik",
+   "url": "https://www.youtube.com/watch?v=rfX4SPH6EcI",
+   "source": "last30days",
+   "sourceLabel": "last30days · YouTube",
+   "publishedAt": "2026-12-18T12:00:00Z",
+   "engagement": {
+    "points": 0,
+    "comments": 0,
+    "views": 13
+   },
    "tags": [
     "Konzert"
    ],
-   "firstSeenAt": "2026-12-21T11:52:00Z",
+   "query": "Regensburg Konzert",
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -96,7 +118,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "news-e2506e5c54607cd914",
@@ -113,7 +135,7 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-e966089848cd1bf04f",
@@ -133,7 +155,7 @@
    "author": "straightouttabavaria",
    "context": "Finden von events",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-e6f440fab22f6381d6",
@@ -155,7 +177,7 @@
    "author": "straightouttabavaria",
    "context": "Finden von events",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "post-d6b4ec6d3572cf945c",
@@ -175,7 +197,7 @@
     "Party"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-2240e932a39ea3ef43",
@@ -195,7 +217,7 @@
    "author": "OM75",
    "context": "Musiker aus Regensburg, Deggendorf und Umgebung gesucht! 🎸",
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "post-6b44d8e69dc596a268",
@@ -216,7 +238,7 @@
     "Sport"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "news-e04f6edf1396e40922",
@@ -233,24 +255,7 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "news-2302239cc329c5d782",
-   "kind": "news",
-   "category": "culture",
-   "title": "Sehen ist nicht alles: Ausstellung im Blindeninstitut Regensburg macht Kunst fühlbar",
-   "excerpt": "Meldung von Wochenblatt.de.",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRlNxWGRJQ215M1FJREpXT1JxQ2plY1lYTUFwTlE1QS1KZzRKLWdSWS13UGhaZGZIdnRNU2hwVG80aGlfMDg2SmVuYU9WbXVnSWpqYzdoMHVORXlZaURSeWVtdnFaZUtzYUVwTFZyVEJ1UDhjRXM2RFVMMnR3ODFDQnBIbjVwWDFpLTZ2OG5MSU5TN3FIR2ZYQ3l2MXBVckNiUk5QdmRLUEpFekh6VlJLaWdHQnNEWkpnUDM3MFoyQnVEVEo4SGhmeDVBck5qbnJxeG9mTFBNNHNmSDBkUnJsZ3Bsbw?oc=5",
-   "source": "news",
-   "sourceLabel": "Wochenblatt.de",
-   "publishedAt": "2026-12-08T10:09:12Z",
-   "engagement": {},
-   "tags": [
-    "Kultur"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-a8062e5eeba1719693",
@@ -274,7 +279,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-9129be6980dc7e8db7",
@@ -296,7 +301,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-35d39bba64f055d4e1",
@@ -320,7 +325,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-ae7cd833acc638e6e3",
@@ -343,7 +348,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-fc44aaad1fbe116f63",
@@ -366,7 +371,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-9c2862d38a917438c4",
@@ -388,7 +393,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-a5f7d78578b86d1d37",
@@ -411,7 +416,7 @@
    "author": "lamphish",
    "context": "Technoszene Regensburg",
    "firstSeenAt": "2026-12-20T21:27:32Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "post-5888c22787d58cccf7",
@@ -435,7 +440,7 @@
     "last30days · Reddit"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-68cfda897c17465401",
@@ -457,7 +462,7 @@
    "author": "NonCredibleGenius",
    "context": "Silvesterparty in Regensburg",
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "post-c08e444b52dc1650cb",
@@ -478,7 +483,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "comment-073d577072195c2842",
@@ -501,7 +506,7 @@
    "author": "br4Inm4gIc",
    "context": "Local restaurants & Christmas market",
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "post-2c51d7a7a64af8ac90",
@@ -521,73 +526,47 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": false
+  },
+  {
+   "id": "news-7537cc44ddbde873fb",
+   "kind": "news",
+   "category": "party",
+   "title": "Nach Clubbesuch in Regensburg: Jugendliche auf Parkplatz vergewaltigt",
+   "excerpt": "Meldung von TAG24.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEd5TTVLMGFlbkVtTmppbWJhT0c0SklPYzVBTEtDOHdjRGZhTzJZczlPOGhmb3oyLWFaVFN2NDlvQ0ZiQ3hyU1dBYWFoN2pOZnBLd1NxWEd1LWUzRXE1WWQyYm5CYVJMdWN4TjNFOXQzeEk5U2dwQWZ2SkxmSUpFWUVCa2Nma1d6LWg2MFRFTTNVUl9VcVZBNTJ1RUMxLTg?oc=5",
+   "source": "news",
+   "sourceLabel": "TAG24",
+   "publishedAt": "2026-11-23T08:00:00Z",
+   "engagement": {},
+   "tags": [
+    "Party"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   }
  ],
  "events": [
   {
-   "id": "event-2c2fee3ebdf8dfbd33",
+   "id": "event-346a9a1e9dbde7e6dc",
    "kind": "event",
    "category": "culture",
-   "title": "Candlelight: Weihnachtsklassiker",
-   "excerpt": "⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik der Weihnachtsklassiker im Schein von tausenden Kerzen! Dieses Kon",
-   "url": "https://allevents.in/regensburg/candlelight-weihnachtsklassiker/2700030035676749",
+   "title": "10. Regensburger Weihnachtscircus",
+   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
+   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2026-12-20T00:00:00Z",
-   "eventEnd": "2026-12-22T00:00:00Z",
+   "eventStart": "2026-12-16T00:00:00Z",
+   "eventEnd": "2026-12-25T00:00:00Z",
    "dateOnly": true,
-   "venue": "Herzogssaal, Domplatz 3, Regensburg// 93047, Regensburg",
+   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Konzert",
-    "Weihnacht"
+    "Weihnacht",
+    "Fest"
    ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-d3ad20003b548f2fde",
-   "kind": "event",
-   "category": "culture",
-   "title": "The Sarahbanda mit Sarah Willis (Horn)",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/the-sarahbanda-mit-sarah-willis-horn/200030909428600",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-21T00:00:00Z",
-   "eventEnd": "2026-12-21T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Universität Regensburg - Audimax, Universitätsstraße 31, 93053 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Studenten"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-7d535406c1ab8f6109",
-   "kind": "event",
-   "category": "culture",
-   "title": "ROMEO, JULIA & | Tanzabend von Dan Pelleg und Marko E. Weigert",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/romeo-julia-and-tanzabend-von-dan-pelleg-und-marko-e-weigert/200031069669245",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-22T00:00:00Z",
-   "eventEnd": "2026-12-22T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Bismarckplatz 7, 93047 Regensburg, Germany, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Kultur"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -610,7 +589,7 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-75d3586895d161b4d8",
@@ -645,7 +624,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-23T00:00:00Z",
-   "eventEnd": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-23T23:59:00Z",
    "dateOnly": true,
    "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -653,6 +632,28 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:35:10Z",
+   "isNew": false
+  },
+  {
+   "id": "event-9c86664e603a75af0e",
+   "kind": "event",
+   "category": "culture",
+   "title": "Arthur Hofmann - live on stage Heiligabend",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/arthur-hofmann-live-on-stage-heiligabend/200031343986138",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-24T00:00:00Z",
+   "eventEnd": "2026-12-24T23:59:00Z",
+   "dateOnly": true,
+   "venue": "MAX Club, Regensburger Straße 25, 93142 Maxhütte-Haidhof, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -695,7 +696,7 @@
     "Techno"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-480d1b8605e4d79675",
@@ -717,7 +718,7 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-221d94348412c9369f",
@@ -740,51 +741,7 @@
     "Fest"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-c5feb2858bc7acb288",
-   "kind": "event",
-   "category": "culture",
-   "title": "DonauwelleComedy Open Mic im Tiki Beat",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-27T00:00:00Z",
-   "eventEnd": "2026-12-27T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Comedy",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-21T11:52:00Z",
-   "isNew": true
-  },
-  {
-   "id": "event-0d10e38cb0e33afc96",
-   "kind": "event",
-   "category": "party",
-   "title": "Happy New Year!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/happy-new-year/200031159518759",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-28T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Silvester"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-61334798f3cbc1120a",
@@ -806,6 +763,27 @@
     "Konzert"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": false
+  },
+  {
+   "id": "event-52cd8dd58ad56980fc",
+   "kind": "event",
+   "category": "party",
+   "title": "Happy New Year!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/happy-new-year/200031352081050",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-29T00:00:00Z",
+   "eventEnd": "2026-12-29T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -828,7 +806,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-2cfed7573bb285ab0b",
@@ -849,7 +827,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-f96d03c97fc812d938",
@@ -870,7 +848,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-d5a5bd5855d86ecf19",
@@ -893,7 +871,7 @@
     "Sport"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-a39894b65d1f3b0c68",
@@ -915,7 +893,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-bd67131cea7345d188",
@@ -928,13 +906,13 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-02T00:00:00Z",
-   "eventEnd": "2027-01-02T23:59:00Z",
+   "eventEnd": "2027-02-21T00:00:00Z",
    "dateOnly": true,
    "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-7cd6f60a921f3f2a9f",
@@ -947,80 +925,20 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-02T00:00:00Z",
-   "eventEnd": "2027-01-02T23:59:00Z",
+   "eventEnd": "2027-01-09T00:00:00Z",
    "dateOnly": true,
    "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-5bc6ca4671770b2043",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Ed Sheeran & Coldplay",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/candlelight-ed-sheeran-and-coldplay/2700030035676442",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-8846881d9736ee4de8",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Queen vs. ABBA",
-   "excerpt": "⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik von Queen vs. ABBA im Schein tausender Kerzen! Es spielt ein Strei",
-   "url": "https://allevents.in/regensburg/candlelight-queen-vs-abba/2700030035677057",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Sport"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-d73506c0fe49c385d1",
-   "kind": "event",
-   "category": "culture",
-   "title": "Regensburgs großes Speed Dating Event",
-   "excerpt": "Du lernst beim Speed Dating bis zu 10 Singles in einem Gespräch kennen. Jedes Speed Dating wird von einem unserere Love Angels moderiert.About this EventTriff viele neue Singles in Regensburg bei einem unserer Speed",
-   "url": "https://allevents.in/regensburg/regensburgs-großes-speed-dating-event/10000914424487257",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-0148054beeaa332b8e",
    "kind": "event",
    "category": "concert",
    "title": "MYLO IS BACK mit DJ Tom Larusso - Di.05.01.27",
-   "excerpt": "MYLO IS BACK – DIE REVIVAL PARTY! 🔥 ❤️ WISST IHR NOCH? DIE GUTE ALTE MYLO-ZEIT! ❤️ Die legendären Ü30-Partys, die weit über Regensburg hinaus bekannt waren! 🥳 🎶 Der beste Sound! 💃 Die beste Stimmung! 🕺 Die besten Partypeople! 🍾 Und Nächte, die man nie",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/mylo-is-back-mit-dj-tom-larusso-di050127/200031066472324",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -1030,11 +948,9 @@
    "dateOnly": true,
    "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
-   "tags": [
-    "Party"
-   ],
+   "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-47b83fa6048326cc4d",
@@ -1047,13 +963,13 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-08T00:00:00Z",
-   "eventEnd": "2027-01-08T23:59:00Z",
+   "eventEnd": "2027-02-28T00:00:00Z",
    "dateOnly": true,
    "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-00036cf6b093dc72f9",
@@ -1066,7 +982,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-08T00:00:00Z",
-   "eventEnd": "2027-01-08T23:59:00Z",
+   "eventEnd": "2027-02-21T00:00:00Z",
    "dateOnly": true,
    "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
    "engagement": {},
@@ -1074,7 +990,7 @@
     "Konzert"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-f43ff33a029e9749e3",
@@ -1095,7 +1011,7 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-3e35ed949c85baf910",
@@ -1116,7 +1032,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-32746c17d9a6c08d0e",
@@ -1138,7 +1054,7 @@
     "Sport"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-5c122b7d56050cb828",
@@ -1159,6 +1075,27 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": false
+  },
+  {
+   "id": "event-24ea68b760f3bf3d51",
+   "kind": "event",
+   "category": "culture",
+   "title": "Vision Board Night x Girls Community Regensburg ✨",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/vision-board-night-x-girls-community-regensburg/100002007379523191",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-14T00:00:00Z",
+   "eventEnd": "2027-01-14T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Barbella Café Bar Restaurant, Bischof-Konrad-Straße 4B, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -1178,7 +1115,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-392d24847d9b8747c6",
@@ -1220,7 +1157,7 @@
     "Konzert"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-f2e068905455e88939",
@@ -1241,7 +1178,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-5ab4b8fa8b91ca5f70",
@@ -1262,6 +1199,28 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": false
+  },
+  {
+   "id": "event-aa4c022c82932c1ec0",
+   "kind": "event",
+   "category": "culture",
+   "title": "JENSEITS DER BLAUEN GRENZE | Schauspiel nach dem Roman von Dorit Linke",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/jenseits-der-blauen-grenze-schauspiel-nach-dem-roman-von-dorit-linke/200031148952455",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-17T00:00:00Z",
+   "eventEnd": "2027-01-17T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Junges Theater Regensburg, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   },
   {
@@ -1283,7 +1242,7 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-dd596d25ac3fce668f",
@@ -1305,7 +1264,7 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-68ca259355f88f57e2",
@@ -1324,7 +1283,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-79ed9a1aef9f73538c",
@@ -1343,7 +1302,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-05386fe32e5de42391",
@@ -1362,7 +1321,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-28f1c11435a01355df",
@@ -1381,7 +1340,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-92bca96311e3a45b65",
@@ -1402,7 +1361,7 @@
     "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-05dd47807617d70996",
@@ -1421,28 +1380,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
-  },
-  {
-   "id": "event-dbb3657dd135f5b250",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "das Stadtwerk.Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-2ce18dd6094338d082",
@@ -1463,7 +1401,29 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": true
+   "isNew": false
+  },
+  {
+   "id": "event-dbb3657dd135f5b250",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar",
+   "excerpt": "🎶 Get Ready for Manowar Live at das Stadtwerk.Donau-Arena on Monday, February 1, 2027! 🎶 This is not just a concert—it's a moment you'll talk about for years. Manowar is set to light up das Stadtwerk.Donau-Arena wit",
+   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "das Stadtwerk.Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": false
   },
   {
    "id": "event-687186bf4d2d35e6c6",
@@ -1482,6 +1442,27 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-21T11:52:00Z",
+   "isNew": true
+  },
+  {
+   "id": "event-4aa0392e6f6960fba0",
+   "kind": "event",
+   "category": "culture",
+   "title": "Faschingsball BAD TASTE bei Glöckl im DEZ",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/faschingsball-bad-taste-bei-glöckl-im-dez/200031225083055",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-05T00:00:00Z",
+   "eventEnd": "2027-02-06T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Weichser Weg 5, Regensburg, Weichser Weg 5, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Fest"
+   ],
+   "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": true
   }
  ],
