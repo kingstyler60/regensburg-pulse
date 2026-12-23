@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-22T11:39:27Z",
+ "generatedAt": "2026-12-23T11:30:21Z",
  "windowDays": 30,
  "stats": {
-  "items": 23,
-  "events": 44,
-  "new": 13,
+  "items": 22,
+  "events": 43,
+  "new": 12,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -20,14 +20,14 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 44 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 44
+   "detail": "AllEvents: 43 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 43
   },
   {
    "id": "news",
    "ok": true,
-   "detail": "4/4 Suchanfragen · 5 aktuelle Meldungen",
-   "count": 5
+   "detail": "4/4 Suchanfragen · 4 aktuelle Meldungen",
+   "count": 4
   },
   {
    "id": "last30days",
@@ -96,7 +96,7 @@
    "engagement": {
     "points": 0,
     "comments": 0,
-    "views": 13
+    "views": 14
    },
    "tags": [
     "Konzert"
@@ -527,92 +527,9 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
-  },
-  {
-   "id": "news-7537cc44ddbde873fb",
-   "kind": "news",
-   "category": "party",
-   "title": "Nach Clubbesuch in Regensburg: Jugendliche auf Parkplatz vergewaltigt",
-   "excerpt": "Meldung von TAG24.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEd5TTVLMGFlbkVtTmppbWJhT0c0SklPYzVBTEtDOHdjRGZhTzJZczlPOGhmb3oyLWFaVFN2NDlvQ0ZiQ3hyU1dBYWFoN2pOZnBLd1NxWEd1LWUzRXE1WWQyYm5CYVJMdWN4TjNFOXQzeEk5U2dwQWZ2SkxmSUpFWUVCa2Nma1d6LWg2MFRFTTNVUl9VcVZBNTJ1RUMxLTg?oc=5",
-   "source": "news",
-   "sourceLabel": "TAG24",
-   "publishedAt": "2026-11-23T08:00:00Z",
-   "engagement": {},
-   "tags": [
-    "Party"
-   ],
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
   }
  ],
  "events": [
-  {
-   "id": "event-346a9a1e9dbde7e6dc",
-   "kind": "event",
-   "category": "culture",
-   "title": "10. Regensburger Weihnachtscircus",
-   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
-   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-16T00:00:00Z",
-   "eventEnd": "2026-12-25T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Weihnacht",
-    "Fest"
-   ],
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
-  },
-  {
-   "id": "event-b4011decdf12b4393c",
-   "kind": "event",
-   "category": "concert",
-   "title": "WEIHNACHTSZUSATZKONZERT mit Zwoa Achter'l-bitte! am HAIDPLATZ REGENSBURG",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/weihnachtszusatzkonzert-mit-zwoa-achterl-bitte-am-haidplatz-regensburg/200031244593528",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-22T00:00:00Z",
-   "eventEnd": "2026-12-22T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Haidplatz, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Weihnacht"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "event-75d3586895d161b4d8",
-   "kind": "event",
-   "category": "party",
-   "title": "Salsa Cubana & Rueda Weihnachtsspecial & Weihnachtsfeier - Tanzen für den Guten Zweck",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/salsa-cubana-and-rueda-weihnachtsspecial-and-weihnachtsfeier-tanzen-für-den-guten-zweck/200030852937824",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-22T00:00:00Z",
-   "eventEnd": "2026-12-22T23:59:00Z",
-   "dateOnly": true,
-   "venue": "SG Walhalla, Am Holzhof 1, 93059 Regensburg, Glasbläserstraße 3, 93059 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Kultur",
-    "Weihnacht"
-   ],
-   "firstSeenAt": "2026-12-21T11:52:00Z",
-   "isNew": true
-  },
   {
    "id": "event-1640a14f1609f3aeed",
    "kind": "event",
@@ -632,70 +549,6 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-20T21:35:10Z",
-   "isNew": false
-  },
-  {
-   "id": "event-9c86664e603a75af0e",
-   "kind": "event",
-   "category": "culture",
-   "title": "Arthur Hofmann - live on stage Heiligabend",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/arthur-hofmann-live-on-stage-heiligabend/200031343986138",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-24T00:00:00Z",
-   "eventEnd": "2026-12-24T23:59:00Z",
-   "dateOnly": true,
-   "venue": "MAX Club, Regensburger Straße 25, 93142 Maxhütte-Haidhof, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Konzert"
-   ],
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
-  },
-  {
-   "id": "event-1476955061d636e39b",
-   "kind": "event",
-   "category": "party",
-   "title": "SalsaBachata Party | 2 Areas",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-27T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party"
-   ],
-   "firstSeenAt": "2026-12-21T11:52:00Z",
-   "isNew": true
-  },
-  {
-   "id": "event-8141caeb6e241d6ca9",
-   "kind": "event",
-   "category": "concert",
-   "title": "DJ TANITH/BERLIN @BUNKER X-MAS RAVE",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/dj-tanith-berlin-bunker-x-mas-rave/200030909430912",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-27T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Domplatz 3, 93047 Regensburg, Deutschland",
-   "engagement": {},
-   "tags": [
-    "Techno"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
   },
   {
@@ -744,6 +597,27 @@
    "isNew": false
   },
   {
+   "id": "event-0d10e38cb0e33afc96",
+   "kind": "event",
+   "category": "party",
+   "title": "Happy New Year!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/happy-new-year/200031159518759",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-28T00:00:00Z",
+   "eventEnd": "2026-12-29T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
+  },
+  {
    "id": "event-61334798f3cbc1120a",
    "kind": "event",
    "category": "concert",
@@ -764,27 +638,6 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
-  },
-  {
-   "id": "event-52cd8dd58ad56980fc",
-   "kind": "event",
-   "category": "party",
-   "title": "Happy New Year!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/happy-new-year/200031352081050",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-29T00:00:00Z",
-   "eventEnd": "2026-12-29T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Silvester"
-   ],
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
   },
   {
    "id": "event-e01e899d3807c817dd",
@@ -934,6 +787,27 @@
    "isNew": false
   },
   {
+   "id": "event-34748d30337aee2b44",
+   "kind": "event",
+   "category": "concert",
+   "title": "ANNA KATT Konzert | Present Yoga",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/anna-katt-konzert-present-yoga/200031124758416",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-04T00:00:00Z",
+   "eventEnd": "2027-01-04T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Weißbräuhausgasse 2, 93047 Regensburg, Deutschland",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
+  },
+  {
    "id": "event-0148054beeaa332b8e",
    "kind": "event",
    "category": "concert",
@@ -951,6 +825,27 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-37f2031bfe985f4c01",
+   "kind": "event",
+   "category": "culture",
+   "title": "Keramik bemalen - Girls Community Regensburg",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/keramik-bemalen-girls-community-regensburg/100002007379110958",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-06T00:00:00Z",
+   "eventEnd": "2027-01-06T23:59:00Z",
+   "dateOnly": true,
+   "venue": "La Fabrique, Lessingstraße 20, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
   },
   {
    "id": "event-47b83fa6048326cc4d",
@@ -1118,6 +1013,25 @@
    "isNew": false
   },
   {
+   "id": "event-a8eb91a68f91460585",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Sezen Aksu",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-sezen-aksu-regensburg/200030426827351",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Niedermünsterkirche, Niedermünstergasse 6, Regensburg, Niedermünstergasse 6, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
+  },
+  {
    "id": "event-392d24847d9b8747c6",
    "kind": "event",
    "category": "culture",
@@ -1136,7 +1050,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-21T11:52:00Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-dcd702a3971f4c5e22",
@@ -1202,28 +1116,6 @@
    "isNew": false
   },
   {
-   "id": "event-aa4c022c82932c1ec0",
-   "kind": "event",
-   "category": "culture",
-   "title": "JENSEITS DER BLAUEN GRENZE | Schauspiel nach dem Roman von Dorit Linke",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/jenseits-der-blauen-grenze-schauspiel-nach-dem-roman-von-dorit-linke/200031148952455",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-17T00:00:00Z",
-   "eventEnd": "2027-01-17T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Junges Theater Regensburg, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Kultur",
-    "Sport"
-   ],
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
-  },
-  {
    "id": "event-bd8c4b0faf94a99e5d",
    "kind": "event",
    "category": "culture",
@@ -1243,6 +1135,44 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-4d2e9ca8e7d3e4bb84",
+   "kind": "event",
+   "category": "culture",
+   "title": "Female Business Meetup Regensburg",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-21T00:00:00Z",
+   "eventEnd": "2027-01-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
+  },
+  {
+   "id": "event-4078247ff48b2c6685",
+   "kind": "event",
+   "category": "culture",
+   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Michael Mauerer",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-michael-mauerer/100002005266785937",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-21T00:00:00Z",
+   "eventEnd": "2027-01-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": true
   },
   {
    "id": "event-dd596d25ac3fce668f",
@@ -1426,22 +1356,22 @@
    "isNew": false
   },
   {
-   "id": "event-687186bf4d2d35e6c6",
+   "id": "event-264b6d184cbc173a78",
    "kind": "event",
    "category": "culture",
-   "title": "Mit Gold das Vermögen langfristig vor Kaufkraftverlust schützen",
+   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Peter Gawlick",
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/mit-gold-das-vermögen-langfristig-vor-kaufkraftverlust-schützen/100002003193567886",
+   "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-peter-gawlick/100002006370900373",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-02-04T00:00:00Z",
    "eventEnd": "2027-02-04T23:59:00Z",
    "dateOnly": true,
-   "venue": "Novotel Regensburg Zentrum, Landshuter Straße 27, Regensburg",
+   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, Regensburg",
    "engagement": {},
    "tags": [],
-   "firstSeenAt": "2026-12-21T11:52:00Z",
+   "firstSeenAt": "2026-12-23T11:30:21Z",
    "isNew": true
   },
   {
@@ -1463,6 +1393,25 @@
     "Fest"
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
+   "isNew": true
+  },
+  {
+   "id": "event-e5353b7be07b0dda7c",
+   "kind": "event",
+   "category": "culture",
+   "title": "Regensburg / Robert Korólczyk - \"Bo co ludzie powiedzą!\" 6.02.27",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/regensburg-robert-korólczyk-bo-co-ludzie-powiedzą-60227/200031148962537",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-06T00:00:00Z",
+   "eventEnd": "2027-02-06T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kultur & Kongresszentrum Regensburg, Adolph-Kolping-Straße 1, Kolpinghaus Regensburg, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
    "isNew": true
   }
  ],
