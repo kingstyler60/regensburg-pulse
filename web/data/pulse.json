@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-23T11:30:21Z",
+ "generatedAt": "2026-12-24T11:30:08Z",
  "windowDays": 30,
  "stats": {
-  "items": 22,
-  "events": 43,
+  "items": 20,
+  "events": 46,
   "new": 12,
   "sourcesOk": 3,
   "sourcesTotal": 4
@@ -14,26 +14,26 @@
   {
    "id": "reddit",
    "ok": false,
-   "detail": "Arctic Shift nicht erreichbar: HTTPError: HTTP Error 500: Internal Server Error",
+   "detail": "Arctic Shift nicht erreichbar: HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
    "count": 0
   },
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 43 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 43
+   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 46
   },
   {
    "id": "news",
    "ok": true,
-   "detail": "4/4 Suchanfragen · 4 aktuelle Meldungen",
-   "count": 4
+   "detail": "4/4 Suchanfragen · 3 aktuelle Meldungen",
+   "count": 3
   },
   {
    "id": "last30days",
    "ok": true,
-   "detail": "3/3 Suchläufe erfolgreich · 1 frische, passende Treffer",
-   "count": 1
+   "detail": "3/3 Suchläufe erfolgreich · 0 frische, passende Treffer",
+   "count": 0
   }
  ],
  "last30days": {
@@ -61,7 +61,7 @@
     "query": "Regensburg Konzert",
     "ok": true,
     "resultCount": 2,
-    "relevantCount": 1
+    "relevantCount": 0
    }
   ]
  },
@@ -81,29 +81,7 @@
     "Weihnacht"
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
-  },
-  {
-   "id": "video-1b4a1d982f0178d479",
-   "kind": "video",
-   "category": "concert",
-   "title": "Songslam Regensburg, Alte Mälzerei, 10.12.26, Teil 1",
-   "excerpt": "Songslam Regensburg, Alte Mälzerei, 10.12.26, Teil 1 Mein Auftritt beim Songslam, der gleichzeitig mein erster Liveauftritt mit meiner Musik war. #singersongwriter #heimatsound #akustik #bayerisch #ersterliveauftritt #akustikpop #cd #livemusik #mundart #mundartmusik",
-   "url": "https://www.youtube.com/watch?v=rfX4SPH6EcI",
-   "source": "last30days",
-   "sourceLabel": "last30days · YouTube",
-   "publishedAt": "2026-12-18T12:00:00Z",
-   "engagement": {
-    "points": 0,
-    "comments": 0,
-    "views": 14
-   },
-   "tags": [
-    "Konzert"
-   ],
-   "query": "Regensburg Konzert",
-   "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "news-0dd3e84bf4f3dd872d",
@@ -129,7 +107,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd05WSE1LN3gyYnUzTEs4ZXhCVU5UWnZLMjNSOGJZU2xoTmhHQzNTMmVDc2pFSmdBODk1WUpJenVKYnp6Q0t4Z19XX0RtcUFMaWlXNm5aVTdXNE9wd0FYOWFBRGZZRXE5b0IzS2ZWMDRmSFBuMTYwb2JyTUFaX2twYk9ITE0xUnVSTkZuSExCenMxaHVTZjVLcXhUNDdsX1hBWGRzUjhOc0FBTVhCejNTSFNQcDFKNnJEdXl3?oc=5",
    "source": "news",
    "sourceLabel": "SZ.de",
-   "publishedAt": "2026-12-16T11:52:52Z",
+   "publishedAt": "2026-12-16T08:00:00Z",
    "engagement": {},
    "tags": [
     "Kultur"
@@ -236,23 +214,6 @@
    "tags": [
     "Konzert",
     "Sport"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "news-e04f6edf1396e40922",
-   "kind": "news",
-   "category": "culture",
-   "title": "Theater Regensburg: Auszeichnung für Regensburger Tenor Konstantin Igl",
-   "excerpt": "Meldung von Regensburger Nachrichten.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlVYY2M1SVVSS2R4dGt6S1gzb1VwalJMWVVjbW9pVWsxQThmMkJBQnZGbFA2SElmTnlNcjF6eWNxcTFLd3dhLVpESUhjc0pwZGZGSkNqT0FNYzJ4VW1VMzB2bk0tb3ViUVRzaHQzellpZ0tQdzE0bTI0LVA2YmFaOFgybmRpY1F5SVo3bTI4NE9jNER3eHlLTUVRd0xXZEdsN1RXeVd2YWs1d2xZamp3VjJFYktDcWliNVdPMHYtc0hVLXlnNGJycGdDSHh0Um8?oc=5",
-   "source": "news",
-   "sourceLabel": "Regensburger Nachrichten",
-   "publishedAt": "2026-12-09T12:00:00Z",
-   "engagement": {},
-   "tags": [
-    "Kultur"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
@@ -541,7 +502,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-23T00:00:00Z",
-   "eventEnd": "2026-12-23T23:59:00Z",
+   "eventEnd": "2026-12-31T00:00:00Z",
    "dateOnly": true,
    "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -550,6 +511,47 @@
    ],
    "firstSeenAt": "2026-12-20T21:35:10Z",
    "isNew": false
+  },
+  {
+   "id": "event-530acdda9c7f1c0579",
+   "kind": "event",
+   "category": "culture",
+   "title": "10. Regensburger Weihnachtscircus",
+   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
+   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-25T00:00:00Z",
+   "eventEnd": "2026-12-25T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Weihnacht",
+    "Fest"
+   ],
+   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "isNew": true
+  },
+  {
+   "id": "event-54814e7fa48e67db7e",
+   "kind": "event",
+   "category": "concert",
+   "title": "Charivari 30plus mit DJ Andy",
+   "excerpt": "Auch im besten Alter noch richtig Feiern? Garantiert ist jede Menge Spaß für alle, die zu dem Sound ihrer Jugend so richtig abschalten wollen. In der Eventhall Airport erwartet euch echt kultiger Abend mit tollen Menschen im besten Alter, ein Bistro mit w",
+   "url": "https://allevents.in/regensburg/charivari-30plus-mit-dj-andy/200031363176809",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-26T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Ernst-Frenzel-Str. 16, 93083 Obertraubling, Germany, Ernst-Frenzel-Straße 16, 93083 Obertraubling, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "isNew": true
   },
   {
    "id": "event-480d1b8605e4d79675",
@@ -597,6 +599,29 @@
    "isNew": false
   },
   {
+   "id": "event-c5feb2858bc7acb288",
+   "kind": "event",
+   "category": "culture",
+   "title": "DonauwelleComedy Open Mic im Tiki Beat",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-27T00:00:00Z",
+   "eventEnd": "2026-12-27T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Comedy",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "isNew": true
+  },
+  {
    "id": "event-0d10e38cb0e33afc96",
    "kind": "event",
    "category": "party",
@@ -607,7 +632,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-29T00:00:00Z",
+   "eventEnd": "2026-12-28T23:59:00Z",
    "dateOnly": true,
    "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -749,6 +774,28 @@
    "isNew": false
   },
   {
+   "id": "event-5732d01aaf6c59cfd4",
+   "kind": "event",
+   "category": "concert",
+   "title": "Jockels boarische Grusel Gschicht -Wer Rocky mag, wird Jockel lieben!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/jockels-boarische-grusel-gschicht-wer-rocky-mag-wird-jockel-lieben/200030800236638",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-01T00:00:00Z",
+   "eventEnd": "2027-01-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Dultplatz, 93059 Regensburg, Deutschland, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Fest"
+   ],
+   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "isNew": true
+  },
+  {
    "id": "event-bd67131cea7345d188",
    "kind": "event",
    "category": "culture",
@@ -766,46 +813,6 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
-  },
-  {
-   "id": "event-7cd6f60a921f3f2a9f",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Tribut an Hans Zimmer",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/candlelight-tribut-an-hans-zimmer/2700030035677926",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-02T00:00:00Z",
-   "eventEnd": "2027-01-09T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "event-34748d30337aee2b44",
-   "kind": "event",
-   "category": "concert",
-   "title": "ANNA KATT Konzert | Present Yoga",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/anna-katt-konzert-present-yoga/200031124758416",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-04T00:00:00Z",
-   "eventEnd": "2027-01-04T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Weißbräuhausgasse 2, 93047 Regensburg, Deutschland",
-   "engagement": {},
-   "tags": [
-    "Konzert"
-   ],
-   "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
   },
   {
    "id": "event-0148054beeaa332b8e",
@@ -991,7 +998,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-6ba8f88eb154717e68",
@@ -1099,7 +1106,7 @@
    "kind": "event",
    "category": "culture",
    "title": "MARTIN FRANK",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Sie sehnen sich nach einem Kurzurlaub aus dem Wahnsinn der Welt? Dann kommen Sie für einen zweistündigen Comedyabend nach Allegro Süd. Sie wissen nicht, wo das liegt? Martin auch nicht. Aber der 33-jährige Comedian hat alles im Gepäck, was der Name „Alleg",
    "url": "https://allevents.in/regensburg/martin-frank-regensburg/200029359329337",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -1110,6 +1117,7 @@
    "venue": "Donau-Arena, Walhalla Allee 22,Regensburg, Germany, Regensburg",
    "engagement": {},
    "tags": [
+    "Comedy",
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
@@ -1254,6 +1262,27 @@
    "isNew": false
   },
   {
+   "id": "event-5e22e7517d2ee29c64",
+   "kind": "event",
+   "category": "culture",
+   "title": "Tod im Beichtstuhl (Dinner mit Killer)",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/tod-im-beichtstuhl-dinner-mit-killer/200031159023900",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-23T00:00:00Z",
+   "eventEnd": "2027-01-23T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Zum Kneißl, Jahnweg 8A, 93173 Wenzenbach, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "isNew": true
+  },
+  {
    "id": "event-28f1c11435a01355df",
    "kind": "event",
    "category": "culture",
@@ -1313,6 +1342,27 @@
    "isNew": false
   },
   {
+   "id": "event-dbb3657dd135f5b250",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "das Stadtwerk.Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": false
+  },
+  {
    "id": "event-2ce18dd6094338d082",
    "kind": "event",
    "category": "culture",
@@ -1331,28 +1381,6 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "event-dbb3657dd135f5b250",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar",
-   "excerpt": "🎶 Get Ready for Manowar Live at das Stadtwerk.Donau-Arena on Monday, February 1, 2027! 🎶 This is not just a concert—it's a moment you'll talk about for years. Manowar is set to light up das Stadtwerk.Donau-Arena wit",
-   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "das Stadtwerk.Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": false
   },
   {
@@ -1393,7 +1421,7 @@
     "Fest"
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-e5353b7be07b0dda7c",
