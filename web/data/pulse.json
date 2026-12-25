@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-24T11:30:08Z",
+ "generatedAt": "2026-12-25T11:34:05Z",
  "windowDays": 30,
  "stats": {
   "items": 20,
-  "events": 46,
-  "new": 12,
+  "events": 49,
+  "new": 8,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -20,8 +20,8 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 46
+   "detail": "AllEvents: 45 Termine · Eventbrite: 11 Termine",
+   "count": 49
   },
   {
    "id": "news",
@@ -60,7 +60,7 @@
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 2,
+    "resultCount": 1,
     "relevantCount": 0
    }
   ]
@@ -502,7 +502,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-23T00:00:00Z",
-   "eventEnd": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-29T00:00:00Z",
    "dateOnly": true,
    "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -599,29 +599,6 @@
    "isNew": false
   },
   {
-   "id": "event-c5feb2858bc7acb288",
-   "kind": "event",
-   "category": "culture",
-   "title": "DonauwelleComedy Open Mic im Tiki Beat",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/donauwellecomedy-open-mic-im-tiki-beat/100001998928167960",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-27T00:00:00Z",
-   "eventEnd": "2026-12-27T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Tiki Beat Bar & Club, Arnulfsplatz 4, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Comedy",
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-24T11:30:08Z",
-   "isNew": true
-  },
-  {
    "id": "event-0d10e38cb0e33afc96",
    "kind": "event",
    "category": "party",
@@ -640,7 +617,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-61334798f3cbc1120a",
@@ -672,7 +649,7 @@
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/pink-haus-silvester-rave/100002004856992233",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2026-12-31T00:00:00Z",
    "eventEnd": "2027-01-01T00:00:00Z",
@@ -774,25 +751,26 @@
    "isNew": false
   },
   {
-   "id": "event-5732d01aaf6c59cfd4",
+   "id": "event-b51d27a9970a1d7fb2",
    "kind": "event",
-   "category": "concert",
-   "title": "Jockels boarische Grusel Gschicht -Wer Rocky mag, wird Jockel lieben!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/jockels-boarische-grusel-gschicht-wer-rocky-mag-wird-jockel-lieben/200030800236638",
+   "category": "culture",
+   "title": "BIG BANG 27",
+   "excerpt": "Donnerstag 31.12 / BIG BANG - Das große Silvesterspektakel im SCALA Das Beste kommt immer zum Schluss, denn zum Jahresende feiern wir wieder die längste Party! Die Scala Residents werden euch an diesem Abend so lange bei Tanzlaune halten, bis eure Füße",
+   "url": "https://allevents.in/regensburg/big-bang-27/200031371639046",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2027-01-01T00:00:00Z",
-   "eventEnd": "2027-01-01T23:59:00Z",
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
    "dateOnly": true,
-   "venue": "Dultplatz, 93059 Regensburg, Deutschland, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
+   "venue": "Gesandtenstraße 6, 93047 Regensburg, Germany, Gesandtenstraße 6, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Konzert",
-    "Fest"
+    "Party",
+    "Kultur",
+    "Silvester"
    ],
-   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "firstSeenAt": "2026-12-25T11:34:05Z",
    "isNew": true
   },
   {
@@ -813,6 +791,25 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-d73506c0fe49c385d1",
+   "kind": "event",
+   "category": "culture",
+   "title": "Regensburgs großes Speed Dating Event",
+   "excerpt": "Du lernst beim Speed Dating bis zu 10 Singles in einem Gespräch kennen. Jedes Speed Dating wird von einem unserere Love Angels moderiert.",
+   "url": "https://www.eventbrite.com/e/regensburgs-groes-speed-dating-event-tickets-1852447282689",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-03T00:00:00Z",
+   "eventEnd": "2027-01-03T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-25T11:34:05Z",
+   "isNew": true
   },
   {
    "id": "event-0148054beeaa332b8e",
@@ -838,10 +835,10 @@
    "kind": "event",
    "category": "culture",
    "title": "Keramik bemalen - Girls Community Regensburg",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Keramik bemalen x Girls Community Regensburg ☕️ Ein kreativer Nachmittag, neue Bekanntschaften und am Ende dein ganz persönliches Keramik!",
    "url": "https://allevents.in/regensburg/keramik-bemalen-girls-community-regensburg/100002007379110958",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-01-06T00:00:00Z",
    "eventEnd": "2027-01-06T23:59:00Z",
@@ -852,7 +849,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-47b83fa6048326cc4d",
@@ -980,6 +977,25 @@
    "isNew": false
   },
   {
+   "id": "event-3af19c0671871879e0",
+   "kind": "event",
+   "category": "culture",
+   "title": "HORSCH Seminar in Schwandorf 2027",
+   "excerpt": "Acker- und Pflanzenbau unter Druck: Mit klugen Strategien gegen die Herausforderungen",
+   "url": "https://www.eventbrite.de/e/horsch-seminar-in-schwandorf-2027-tickets-2006059638380",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-13T00:00:00Z",
+   "eventEnd": "2027-01-13T23:59:00Z",
+   "dateOnly": true,
+   "venue": "HORSCH Maschinen SE & Co. KG, Sitzenhof 1, 92421, Schwandorf",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-25T11:34:05Z",
+   "isNew": true
+  },
+  {
    "id": "event-24ea68b760f3bf3d51",
    "kind": "event",
    "category": "culture",
@@ -987,7 +1003,7 @@
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/vision-board-night-x-girls-community-regensburg/100002007379523191",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-01-14T00:00:00Z",
    "eventEnd": "2027-01-14T23:59:00Z",
@@ -1036,7 +1052,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-392d24847d9b8747c6",
@@ -1081,6 +1097,25 @@
    "isNew": false
   },
   {
+   "id": "event-fda6e078c79084d354",
+   "kind": "event",
+   "category": "culture",
+   "title": "Schmökernacht",
+   "excerpt": "Schmökern Sie sich druch unser Büchermeer von 19.30 - 22.00Uhr!",
+   "url": "https://www.eventbrite.de/e/schmokernacht-tickets-2007514645345",
+   "source": "events",
+   "sourceLabel": "Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Buchhandlung Bücherwurm GmbH, Maximilianstraße 4, 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-25T11:34:05Z",
+   "isNew": true
+  },
+  {
    "id": "event-f2e068905455e88939",
    "kind": "event",
    "category": "party",
@@ -1106,7 +1141,7 @@
    "kind": "event",
    "category": "culture",
    "title": "MARTIN FRANK",
-   "excerpt": "Sie sehnen sich nach einem Kurzurlaub aus dem Wahnsinn der Welt? Dann kommen Sie für einen zweistündigen Comedyabend nach Allegro Süd. Sie wissen nicht, wo das liegt? Martin auch nicht. Aber der 33-jährige Comedian hat alles im Gepäck, was der Name „Alleg",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
    "url": "https://allevents.in/regensburg/martin-frank-regensburg/200029359329337",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -1117,7 +1152,6 @@
    "venue": "Donau-Arena, Walhalla Allee 22,Regensburg, Germany, Regensburg",
    "engagement": {},
    "tags": [
-    "Comedy",
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
@@ -1149,10 +1183,10 @@
    "kind": "event",
    "category": "culture",
    "title": "Female Business Meetup Regensburg",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Bist du selbständig und willst dich mit gleichgesinnten Frauen aus deinem Umkreis vernetzen?",
    "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-01-21T00:00:00Z",
    "eventEnd": "2027-01-21T23:59:00Z",
@@ -1161,17 +1195,17 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-4078247ff48b2c6685",
    "kind": "event",
    "category": "culture",
    "title": "BVMID Unternehmerdialog mit einem Powervortrag von Michael Mauerer",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Am Donnerstag, 21.01.2027, findet unser nächster Unternehmer:DIALOG wieder im Sorat Insel Hotel in Regensburg statt.",
    "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-michael-mauerer/100002005266785937",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-01-21T00:00:00Z",
    "eventEnd": "2027-01-21T23:59:00Z",
@@ -1180,7 +1214,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-dd596d25ac3fce668f",
@@ -1262,24 +1296,24 @@
    "isNew": false
   },
   {
-   "id": "event-5e22e7517d2ee29c64",
+   "id": "event-150ce0b22c92872ff6",
    "kind": "event",
    "category": "culture",
-   "title": "Tod im Beichtstuhl (Dinner mit Killer)",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/tod-im-beichtstuhl-dinner-mit-killer/200031159023900",
+   "title": "Cocktailkurs (alkoholisch) in der PinaBar // Girls Community Regensburg",
+   "excerpt": "Lerne coole Cocktail-Tricks und genieße einen entspannten Mädelsabend mit Drinks und guter Laune! <3",
+   "url": "https://www.eventbrite.de/e/cocktailkurs-alkoholisch-in-der-pinabar-girls-community-regensburg-tickets-2007704605521",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-01-23T00:00:00Z",
    "eventEnd": "2027-01-23T23:59:00Z",
    "dateOnly": true,
-   "venue": "Zum Kneißl, Jahnweg 8A, 93173 Wenzenbach, Deutschland, Regensburg",
+   "venue": "Pina Bar Regensburg, Tändlergasse, 93047, Regensburg",
    "engagement": {},
    "tags": [
-    "Sport"
+    "Studenten"
    ],
-   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "firstSeenAt": "2026-12-25T11:34:05Z",
    "isNew": true
   },
   {
@@ -1300,6 +1334,27 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-2fda710a2368fc4c6d",
+   "kind": "event",
+   "category": "culture",
+   "title": "Cocktailkurs (alkoholfrei) in der PinaBar // Girls Community Regensburg",
+   "excerpt": "Lerne coole Cocktail-Tricks und genieße einen entspannten Mädelsabend mit Drinks und guter Laune! <3",
+   "url": "https://allevents.in/regensburg/cocktailkurs-alkoholfrei-in-der-pinabar-girls-community-regensburg/100002007706254453",
+   "source": "events",
+   "sourceLabel": "AllEvents · Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-29T00:00:00Z",
+   "eventEnd": "2027-01-29T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Pina Bar Regensburg, Tändlergasse, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-25T11:34:05Z",
+   "isNew": true
   },
   {
    "id": "event-92bca96311e3a45b65",
@@ -1388,10 +1443,10 @@
    "kind": "event",
    "category": "culture",
    "title": "BVMID Unternehmerdialog mit einem Powervortrag von Peter Gawlick",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Am Donnerstag, 04.02.2027, findet unser nächster Unternehmer:DIALOG wieder im Sorat Insel Hotel in Regensburg statt.",
    "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-peter-gawlick/100002006370900373",
    "source": "events",
-   "sourceLabel": "AllEvents",
+   "sourceLabel": "AllEvents · Eventbrite",
    "publishedAt": null,
    "eventStart": "2027-02-04T00:00:00Z",
    "eventEnd": "2027-02-04T23:59:00Z",
@@ -1400,7 +1455,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-4aa0392e6f6960fba0",
@@ -1440,7 +1495,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": true
+   "isNew": false
   }
  ],
  "channels": [
