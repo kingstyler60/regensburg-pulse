@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-25T11:34:05Z",
+ "generatedAt": "2026-12-26T11:00:06Z",
  "windowDays": 30,
  "stats": {
-  "items": 20,
-  "events": 49,
-  "new": 8,
+  "items": 22,
+  "events": 51,
+  "new": 11,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -20,14 +20,14 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 45 Termine · Eventbrite: 11 Termine",
-   "count": 49
+   "detail": "AllEvents: 47 Termine · Eventbrite: 11 Termine",
+   "count": 51
   },
   {
    "id": "news",
    "ok": true,
-   "detail": "4/4 Suchanfragen · 3 aktuelle Meldungen",
-   "count": 3
+   "detail": "4/4 Suchanfragen · 5 aktuelle Meldungen",
+   "count": 5
   },
   {
    "id": "last30days",
@@ -66,6 +66,23 @@
   ]
  },
  "items": [
+  {
+   "id": "news-ce652b37f0d7b455c4",
+   "kind": "news",
+   "category": "culture",
+   "title": "Regensburg: Weihnachtsmarkt im Spitalgarten bis 6. Januar geöffnet",
+   "excerpt": "Meldung von TV Aktuell.",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUprV2Mtc2k1VE9jcUhkbEtoelUzQUxDTG81RS1mUEk0ZFN3UlBUSnZRbzdpQ2hSMWF3Unp0ZkFQeE1BMm13R2VVNC1LbmxQbklmSE9OejdXSnY5dUcyRnRnbGwyZFlpT0JQb3BDRDBkUDBmMjZjOXU1MzhjaWQzQmJEZDVNdV94TkdtaWQxa3J5cUV2c1VvOE5hUW5KTW1wLVo3Q254TGVNQjFn?oc=5",
+   "source": "news",
+   "sourceLabel": "TV Aktuell",
+   "publishedAt": "2026-12-23T14:11:00Z",
+   "engagement": {},
+   "tags": [
+    "Weihnacht"
+   ],
+   "firstSeenAt": "2026-12-26T11:00:06Z",
+   "isNew": true
+  },
   {
    "id": "news-6b63ae838625d76bc4",
    "kind": "news",
@@ -217,6 +234,23 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "news-e04f6edf1396e40922",
+   "kind": "news",
+   "category": "culture",
+   "title": "Theater Regensburg: Auszeichnung für Regensburger Tenor Konstantin Igl",
+   "excerpt": "Meldung von Regensburger Nachrichten.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlVYY2M1SVVSS2R4dGt6S1gzb1VwalJMWVVjbW9pVWsxQThmMkJBQnZGbFA2SElmTnlNcjF6eWNxcTFLd3dhLVpESUhjc0pwZGZGSkNqT0FNYzJ4VW1VMzB2bk0tb3ViUVRzaHQzellpZ0tQdzE0bTI0LVA2YmFaOFgybmRpY1F5SVo3bTI4NE9jNER3eHlLTUVRd0xXZEdsN1RXeVd2YWs1d2xZamp3VjJFYktDcWliNVdPMHYtc0hVLXlnNGJycGdDSHh0Um8?oc=5",
+   "source": "news",
+   "sourceLabel": "Regensburger Nachrichten",
+   "publishedAt": "2026-12-09T12:00:00Z",
+   "engagement": {},
+   "tags": [
+    "Kultur"
+   ],
+   "firstSeenAt": "2026-12-26T11:00:06Z",
+   "isNew": true
   },
   {
    "id": "comment-a8062e5eeba1719693",
@@ -502,7 +536,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-23T00:00:00Z",
-   "eventEnd": "2026-12-29T00:00:00Z",
+   "eventEnd": "2026-12-31T00:00:00Z",
    "dateOnly": true,
    "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -513,25 +547,24 @@
    "isNew": false
   },
   {
-   "id": "event-530acdda9c7f1c0579",
+   "id": "event-1476955061d636e39b",
    "kind": "event",
-   "category": "culture",
-   "title": "10. Regensburger Weihnachtscircus",
-   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
-   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
+   "category": "party",
+   "title": "SalsaBachata Party | 2 Areas",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2026-12-25T00:00:00Z",
-   "eventEnd": "2026-12-25T23:59:00Z",
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-27T00:00:00Z",
    "dateOnly": true,
-   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
+   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Weihnacht",
-    "Fest"
+    "Party"
    ],
-   "firstSeenAt": "2026-12-24T11:30:08Z",
+   "firstSeenAt": "2026-12-26T11:00:06Z",
    "isNew": true
   },
   {
@@ -551,7 +584,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-24T11:30:08Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-480d1b8605e4d79675",
@@ -599,6 +632,28 @@
    "isNew": false
   },
   {
+   "id": "event-4f22516152a18bf575",
+   "kind": "event",
+   "category": "culture",
+   "title": "10. Regensburger Weihnachtscircus",
+   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
+   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-26T00:00:00Z",
+   "eventEnd": "2026-12-26T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Weihnacht",
+    "Fest"
+   ],
+   "firstSeenAt": "2026-12-26T11:00:06Z",
+   "isNew": true
+  },
+  {
    "id": "event-0d10e38cb0e33afc96",
    "kind": "event",
    "category": "party",
@@ -609,7 +664,7 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-28T23:59:00Z",
+   "eventEnd": "2026-12-29T00:00:00Z",
    "dateOnly": true,
    "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
@@ -835,7 +890,7 @@
    "kind": "event",
    "category": "culture",
    "title": "Keramik bemalen - Girls Community Regensburg",
-   "excerpt": "Keramik bemalen x Girls Community Regensburg ☕️ Ein kreativer Nachmittag, neue Bekanntschaften und am Ende dein ganz persönliches Keramik!",
+   "excerpt": "Keramik bemalen x Girls Community Regensburg ☕️ Ein kreativer Nachmittag, neue Bekanntschaften und am Ende dein ganz persönliches Keramik!About this EventAm 06.Januar treffen wir un",
    "url": "https://allevents.in/regensburg/keramik-bemalen-girls-community-regensburg/100002007379110958",
    "source": "events",
    "sourceLabel": "AllEvents · Eventbrite",
@@ -1015,6 +1070,25 @@
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": false
+  },
+  {
+   "id": "event-7313fba5a464426eee",
+   "kind": "event",
+   "category": "culture",
+   "title": "Ralf Winkelbeiner",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/ralf-winkelbeiner/200031375928140",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-14T00:00:00Z",
+   "eventEnd": "2027-01-14T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kulturzentrum Alte Mälzerei, Galgenbergstraße 20, 93053 Regensburg, Germany, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-26T11:00:06Z",
+   "isNew": true
   },
   {
    "id": "event-6ba8f88eb154717e68",
