@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-26T11:00:06Z",
+ "generatedAt": "2026-12-27T11:11:30Z",
  "windowDays": 30,
  "stats": {
-  "items": 22,
-  "events": 51,
-  "new": 11,
+  "items": 21,
+  "events": 46,
+  "new": 2,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -20,14 +20,14 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 47 Termine · Eventbrite: 11 Termine",
-   "count": 51
+   "detail": "AllEvents: 42 Termine · Eventbrite: 11 Termine",
+   "count": 46
   },
   {
    "id": "news",
    "ok": true,
-   "detail": "4/4 Suchanfragen · 5 aktuelle Meldungen",
-   "count": 5
+   "detail": "4/4 Suchanfragen · 4 aktuelle Meldungen",
+   "count": 4
   },
   {
    "id": "last30days",
@@ -48,7 +48,7 @@
    {
     "query": "Regensburg Party",
     "ok": true,
-    "resultCount": 6,
+    "resultCount": 5,
     "relevantCount": 0
    },
    {
@@ -60,7 +60,7 @@
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 1,
+    "resultCount": 5,
     "relevantCount": 0
    }
   ]
@@ -234,23 +234,6 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
-  },
-  {
-   "id": "news-e04f6edf1396e40922",
-   "kind": "news",
-   "category": "culture",
-   "title": "Theater Regensburg: Auszeichnung für Regensburger Tenor Konstantin Igl",
-   "excerpt": "Meldung von Regensburger Nachrichten.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlVYY2M1SVVSS2R4dGt6S1gzb1VwalJMWVVjbW9pVWsxQThmMkJBQnZGbFA2SElmTnlNcjF6eWNxcTFLd3dhLVpESUhjc0pwZGZGSkNqT0FNYzJ4VW1VMzB2bk0tb3ViUVRzaHQzellpZ0tQdzE0bTI0LVA2YmFaOFgybmRpY1F5SVo3bTI4NE9jNER3eHlLTUVRd0xXZEdsN1RXeVd2YWs1d2xZamp3VjJFYktDcWliNVdPMHYtc0hVLXlnNGJycGdDSHh0Um8?oc=5",
-   "source": "news",
-   "sourceLabel": "Regensburger Nachrichten",
-   "publishedAt": "2026-12-09T12:00:00Z",
-   "engagement": {},
-   "tags": [
-    "Kultur"
-   ],
-   "firstSeenAt": "2026-12-26T11:00:06Z",
-   "isNew": true
   },
   {
    "id": "comment-a8062e5eeba1719693",
@@ -547,113 +530,6 @@
    "isNew": false
   },
   {
-   "id": "event-1476955061d636e39b",
-   "kind": "event",
-   "category": "party",
-   "title": "SalsaBachata Party | 2 Areas",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/salsabachata-party-2-areas/200031225080529",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-27T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Salsa Regensburg, Belgrader Straße 2, 93055 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party"
-   ],
-   "firstSeenAt": "2026-12-26T11:00:06Z",
-   "isNew": true
-  },
-  {
-   "id": "event-54814e7fa48e67db7e",
-   "kind": "event",
-   "category": "concert",
-   "title": "Charivari 30plus mit DJ Andy",
-   "excerpt": "Auch im besten Alter noch richtig Feiern? Garantiert ist jede Menge Spaß für alle, die zu dem Sound ihrer Jugend so richtig abschalten wollen. In der Eventhall Airport erwartet euch echt kultiger Abend mit tollen Menschen im besten Alter, ein Bistro mit w",
-   "url": "https://allevents.in/regensburg/charivari-30plus-mit-dj-andy/200031363176809",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-26T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Ernst-Frenzel-Str. 16, 93083 Obertraubling, Germany, Ernst-Frenzel-Straße 16, 93083 Obertraubling, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-24T11:30:08Z",
-   "isNew": false
-  },
-  {
-   "id": "event-480d1b8605e4d79675",
-   "kind": "event",
-   "category": "party",
-   "title": "RUSSIAN X-MAS ❆ Regensburg",
-   "excerpt": "➠ RUSSIAN X-MAS | SPECIAL EDITION 🎅🏻 ➠ SAMSTAG, 26. DEZ 2026 x REGENSBURG ✨ 🎄 WEIHNACHTEN IST NOCH LANGE NICHT VORBEI! 🔥 Am zweiten Weihnachtsfeiertag erwartet euch im Club LOU ein ganz besonderes X-MAS SPECIAL von SOYUZ EVENTS! Zum Jahresende verwande",
-   "url": "https://allevents.in/regensburg/russian-x-mas-❆-regensburg/200031131778028",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-27T00:00:00Z",
-   "dateOnly": true,
-   "venue": "LOU., Schottenstraße 4,Regensburg, Germany, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Weihnacht"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "event-221d94348412c9369f",
-   "kind": "event",
-   "category": "concert",
-   "title": "HEAVYSAURUS - \"METAL TOUR 2026\"",
-   "excerpt": "Dino-Metal für die ganze Familie! Vom Kinderzimmer bis aufs legendäre Wacken Open Air, vom Familienausflug bis zur Festivalbühne, von kleinen Clubs bis zu großen Hallen – HEAVYSAURUS spielen echten Metal für Groß und Klein. Vier Dinosaurier und ein Drach",
-   "url": "https://allevents.in/regensburg/heavysaurus-metal-tour-2026/200029338846849",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-26T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Airport Obertraubling, Ernst-Frenzel-Straße 16, 93083 Obertraubling, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
-    "Konzert",
-    "Fest"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "event-4f22516152a18bf575",
-   "kind": "event",
-   "category": "culture",
-   "title": "10. Regensburger Weihnachtscircus",
-   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
-   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-26T00:00:00Z",
-   "eventEnd": "2026-12-26T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Weihnacht",
-    "Fest"
-   ],
-   "firstSeenAt": "2026-12-26T11:00:06Z",
-   "isNew": true
-  },
-  {
    "id": "event-0d10e38cb0e33afc96",
    "kind": "event",
    "category": "party",
@@ -826,7 +702,7 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-bd67131cea7345d188",
@@ -864,14 +740,14 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-0148054beeaa332b8e",
    "kind": "event",
    "category": "concert",
    "title": "MYLO IS BACK mit DJ Tom Larusso - Di.05.01.27",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "MYLO IS BACK – DIE REVIVAL PARTY! 🔥 ❤️ WISST IHR NOCH? DIE GUTE ALTE MYLO-ZEIT! ❤️ Die legendären Ü30-Partys, die weit über Regensburg hinaus bekannt waren! 🥳 🎶 Der beste Sound! 💃 Die beste Stimmung! 🕺 Die besten Partypeople! 🍾 Und Nächte, die man nie",
    "url": "https://allevents.in/regensburg/mylo-is-back-mit-dj-tom-larusso-di050127/200031066472324",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -881,7 +757,9 @@
    "dateOnly": true,
    "venue": "Schottenstraße 4, Regensburg, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
-   "tags": [],
+   "tags": [
+    "Party"
+   ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
   },
@@ -1048,7 +926,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-24ea68b760f3bf3d51",
@@ -1187,7 +1065,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-f2e068905455e88939",
@@ -1253,25 +1131,6 @@
    "isNew": false
   },
   {
-   "id": "event-4d2e9ca8e7d3e4bb84",
-   "kind": "event",
-   "category": "culture",
-   "title": "Female Business Meetup Regensburg",
-   "excerpt": "Bist du selbständig und willst dich mit gleichgesinnten Frauen aus deinem Umkreis vernetzen?",
-   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
-   "source": "events",
-   "sourceLabel": "AllEvents · Eventbrite",
-   "publishedAt": null,
-   "eventStart": "2027-01-21T00:00:00Z",
-   "eventEnd": "2027-01-21T23:59:00Z",
-   "dateOnly": true,
-   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": false
-  },
-  {
    "id": "event-4078247ff48b2c6685",
    "kind": "event",
    "category": "culture",
@@ -1285,6 +1144,25 @@
    "eventEnd": "2027-01-21T23:59:00Z",
    "dateOnly": true,
    "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-23T11:30:21Z",
+   "isNew": false
+  },
+  {
+   "id": "event-4d2e9ca8e7d3e4bb84",
+   "kind": "event",
+   "category": "culture",
+   "title": "Female Business Meetup Regensburg",
+   "excerpt": "Bist du selbständig und willst dich mit gleichgesinnten Frauen aus deinem Umkreis vernetzen?",
+   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
+   "source": "events",
+   "sourceLabel": "AllEvents · Eventbrite",
+   "publishedAt": null,
+   "eventStart": "2027-01-21T00:00:00Z",
+   "eventEnd": "2027-01-21T23:59:00Z",
+   "dateOnly": true,
+   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
@@ -1388,7 +1266,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-28f1c11435a01355df",
@@ -1428,7 +1306,7 @@
     "Studenten"
    ],
    "firstSeenAt": "2026-12-25T11:34:05Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-92bca96311e3a45b65",
@@ -1471,27 +1349,6 @@
    "isNew": false
   },
   {
-   "id": "event-dbb3657dd135f5b250",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "das Stadtwerk.Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": false
-  },
-  {
    "id": "event-2ce18dd6094338d082",
    "kind": "event",
    "category": "culture",
@@ -1510,6 +1367,28 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
+   "isNew": false
+  },
+  {
+   "id": "event-dbb3657dd135f5b250",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar",
+   "excerpt": "🎶 Get Ready for Manowar Live at das Stadtwerk.Donau-Arena on Monday, February 1, 2027! 🎶 This is not just a concert—it's a moment you'll talk about for years. Manowar is set to light up das Stadtwerk.Donau-Arena wit",
+   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "das Stadtwerk.Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": false
   },
   {
