@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-28T13:11:04Z",
+ "generatedAt": "2026-12-29T12:36:09Z",
  "windowDays": 30,
  "stats": {
   "items": 21,
-  "events": 44,
-  "new": 8,
+  "events": 46,
+  "new": 17,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -20,8 +20,8 @@
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 44 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 44
+   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 46
   },
   {
    "id": "news",
@@ -54,7 +54,7 @@
    {
     "query": "Regensburg Techno",
     "ok": true,
-    "resultCount": 4,
+    "resultCount": 5,
     "relevantCount": 0
    },
    {
@@ -514,90 +514,25 @@
  ],
  "events": [
   {
-   "id": "event-1640a14f1609f3aeed",
+   "id": "event-ae44201bf346614b46",
    "kind": "event",
    "category": "culture",
-   "title": "DI NERO WINTERGARDEN 21.11.-05.01.27",
-   "excerpt": "**DI NERO WINTERGARDEN – WINTERFEELING PUR!** Funkelnde Weihnachtslichter, wunderschön beleuchtete Christbäume und eine ganz besondere Atmosphäre – unser DI NERO Wintergarden ist wieder einer der schönsten Treffpunkte für gemütliche Winterabende mitten i",
-   "url": "https://allevents.in/regensburg/di-nero-wintergarden-2111-050127/200031334555425",
+   "title": "Alte Mälzerei Regensburg - Zusatz-Show",
+   "excerpt": "Das legendäre Konzert lebt weiter! Mit der AC/DC-Revival Band ´89 gibt`s auch 2026 zum Jahresabschluss wieder ordentlich was auf die Ohren! Zu diesem Konzert gibt es eigentlich nichts zu sagen, denn immer wenn die Jungs der AC/DC Revival Band '89 auf der",
+   "url": "https://allevents.in/regensburg/alte-mälzerei-regensburg-zusatz-show/200031393481938",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2026-12-23T00:00:00Z",
-   "eventEnd": "2026-12-29T00:00:00Z",
+   "eventStart": "2026-12-29T00:00:00Z",
+   "eventEnd": "2026-12-29T23:59:00Z",
    "dateOnly": true,
-   "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
+   "venue": "Kulturzentrum Alte Mälzerei, Galgenbergstraße 20, 93053 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Weihnacht"
-   ],
-   "firstSeenAt": "2026-12-20T21:35:10Z",
-   "isNew": false
-  },
-  {
-   "id": "event-0d10e38cb0e33afc96",
-   "kind": "event",
-   "category": "party",
-   "title": "Happy New Year!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/happy-new-year/200031159518759",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-28T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Silvester"
-   ],
-   "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": false
-  },
-  {
-   "id": "event-e89a7882978b274005",
-   "kind": "event",
-   "category": "culture",
-   "title": "10. Regensburger Weihnachtscircus",
-   "excerpt": "Der Regensburger Weihnachtscircus feiert seinen 10. Geburtstag - das wird gefeiert mit einem noch nie dagewesenen, glanzvollen Programm für die ganze Familie!",
-   "url": "https://allevents.in/regensburg/10-regensburger-weihnachtscircus/200031064301852",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-28T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Dultplatz, Regensburg, Germany, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Weihnacht",
-    "Fest"
-   ],
-   "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
-  },
-  {
-   "id": "event-61334798f3cbc1120a",
-   "kind": "event",
-   "category": "concert",
-   "title": "Monika Roscher Bigband 2026",
-   "excerpt": "\"Ein Gesamtkunstwerk\", attestierte die Süddeutsche Zeitung, eine Mischung aus \"Miles Davis und Meshuggah, Zappa und Zorn\" schrieb Laut.de über die wilde Münchner Großformation zwischen Math-Jazz, Avant-Pop und Prog. Für ihr letztes Album Witchy Activities",
-   "url": "https://allevents.in/regensburg/monika-roscher-bigband-2026/200030441479825",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2026-12-28T00:00:00Z",
-   "eventEnd": "2026-12-28T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Jazzclub Regensburg e.V., Bertoldstraße 9,Regensburg, Germany, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Party",
     "Konzert"
    ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-e01e899d3807c817dd",
@@ -620,6 +555,27 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-f5d53849c25c3a672e",
+   "kind": "event",
+   "category": "party",
+   "title": "Happy New Year!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/happy-new-year/200031338427547",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kreuzgasse 5, Regensburg, Kreuzgasse 5, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-2cfed7573bb285ab0b",
@@ -732,6 +688,25 @@
    "isNew": false
   },
   {
+   "id": "event-ef7b4104dc7a89453a",
+   "kind": "event",
+   "category": "culture",
+   "title": "Wacken:Music:Camp - Schloss Alteglofsheim 2027 - Jetzt anmelden!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/wacken-music-camp-schloss-alteglofsheim-2027-jetzt-anmelden/200031383775309",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-01T00:00:00Z",
+   "eventEnd": "2027-01-06T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Am Schlosshof 1, 93087 Alteglofsheim, Germany, Am Schloßhof 1, 93087 Alteglofsheim, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-28T13:11:04Z",
+   "isNew": true
+  },
+  {
    "id": "event-5732d01aaf6c59cfd4",
    "kind": "event",
    "category": "concert",
@@ -754,25 +729,6 @@
    "isNew": true
   },
   {
-   "id": "event-ef7b4104dc7a89453a",
-   "kind": "event",
-   "category": "culture",
-   "title": "Wacken:Music:Camp - Schloss Alteglofsheim 2027 - Jetzt anmelden!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/wacken-music-camp-schloss-alteglofsheim-2027-jetzt-anmelden/200031383775309",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-01T00:00:00Z",
-   "eventEnd": "2027-01-06T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Am Schlosshof 1, 93087 Alteglofsheim, Germany, Am Schloßhof 1, 93087 Alteglofsheim, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
-  },
-  {
    "id": "event-bd67131cea7345d188",
    "kind": "event",
    "category": "culture",
@@ -783,54 +739,13 @@
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-02T00:00:00Z",
-   "eventEnd": "2027-01-02T23:59:00Z",
+   "eventEnd": "2027-02-21T00:00:00Z",
    "dateOnly": true,
    "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
-  },
-  {
-   "id": "event-7cd6f60a921f3f2a9f",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Tribut an Hans Zimmer",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/candlelight-tribut-an-hans-zimmer/2700030035677926",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-02T00:00:00Z",
-   "eventEnd": "2027-01-09T00:00:00Z",
-   "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
-  },
-  {
-   "id": "event-8846881d9736ee4de8",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Queen vs. ABBA",
-   "excerpt": "⭐ Das einzigartige Live-Musikerlebnis Candlelight verwandelt die verschiedensten Orte in Regensburg in atemberaubende Konzertlocations. Sichere dir jetzt deine Tickets und erlebe die Musik von Queen vs. ABBA im Schein tausender Kerzen! Es spielt ein Strei",
-   "url": "https://allevents.in/regensburg/candlelight-queen-vs-abba/2700030035677057",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-03T00:00:00Z",
-   "eventEnd": "2027-01-03T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Sport"
-   ],
-   "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
   },
   {
    "id": "event-0148054beeaa332b8e",
@@ -850,6 +765,25 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-7c29540af6eaa0f1db",
+   "kind": "event",
+   "category": "culture",
+   "title": "Rauhnacht bei Cherry on Madan's",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/rauhnacht-bei-cherry-on-madans/200031394699143",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-05T00:00:00Z",
+   "eventEnd": "2027-01-05T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Cherry on Madans, Guggenberger See, 93073 Neutraubling,Neutraubling,Germany, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-37f2031bfe985f4c01",
@@ -1040,44 +974,6 @@
    "isNew": false
   },
   {
-   "id": "event-7313fba5a464426eee",
-   "kind": "event",
-   "category": "culture",
-   "title": "Ralf Winkelbeiner",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/ralf-winkelbeiner/200031375928140",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-14T00:00:00Z",
-   "eventEnd": "2027-01-14T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Kulturzentrum Alte Mälzerei, Galgenbergstraße 20, 93053 Regensburg, Germany, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-26T11:00:06Z",
-   "isNew": false
-  },
-  {
-   "id": "event-6ba8f88eb154717e68",
-   "kind": "event",
-   "category": "culture",
-   "title": "Candlelight: Tribut an Linkin Park",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/candlelight-tribut-an-linkin-park/200031225081132",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-15T00:00:00Z",
-   "eventEnd": "2027-01-15T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Niedermünsterkirche, Niedermünstergasse 6, Regensburg, 93047, Regensburg, DE, Niedermünstergasse 6, 93047 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
    "id": "event-a8eb91a68f91460585",
    "kind": "event",
    "category": "culture",
@@ -1095,6 +991,27 @@
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
    "isNew": false
+  },
+  {
+   "id": "event-392d24847d9b8747c6",
+   "kind": "event",
+   "category": "culture",
+   "title": "Physiotherapie meets Orthopädie – Oberwiesenthal 2027.",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/physiotherapie-meets-orthopädie-oberwiesenthal-2027/200031148956004",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-16T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Paracelsusstraße 2, 93053 Regensburg, Germany, Paracelsusstraße 2, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Studenten"
+   ],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-dcd702a3971f4c5e22",
@@ -1118,25 +1035,25 @@
    "isNew": false
   },
   {
-   "id": "event-f2e068905455e88939",
+   "id": "event-8c62737b1827d09c03",
    "kind": "event",
    "category": "party",
-   "title": "NEW YEARS BASH VOL.4 presented by MYSTERICA - Support: Burden of Life",
+   "title": "NEW YEARS BASH VOL.4 presented by MYSTERICA - Support: SCAR COLLECTOR",
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/new-years-bash-vol4-presented-by-mysterica-support-burden-of-life/200029484939945",
+   "url": "https://allevents.in/regensburg/new-years-bash-vol4-presented-by-mysterica-support-scar-collector/200029484939945",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-16T00:00:00Z",
    "eventEnd": "2027-01-16T23:59:00Z",
    "dateOnly": true,
-   "venue": "Airport Obertraubling, Ernst-Frenzel-Str. 16,Obertraubling, Regensburg",
+   "venue": "Airport Obertraubling, Ernst-Frenzel-Str. 16,Obertraubling,Germany, Regensburg",
    "engagement": {},
    "tags": [
     "Silvester"
    ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-5ab4b8fa8b91ca5f70",
@@ -1161,6 +1078,28 @@
    "isNew": false
   },
   {
+   "id": "event-aa4c022c82932c1ec0",
+   "kind": "event",
+   "category": "culture",
+   "title": "JENSEITS DER BLAUEN GRENZE | Schauspiel nach dem Roman von Dorit Linke",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/jenseits-der-blauen-grenze-schauspiel-nach-dem-roman-von-dorit-linke/200031148952455",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-17T00:00:00Z",
+   "eventEnd": "2027-01-17T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Junges Theater Regensburg, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Kultur",
+    "Sport"
+   ],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
    "id": "event-bd8c4b0faf94a99e5d",
    "kind": "event",
    "category": "culture",
@@ -1182,23 +1121,23 @@
    "isNew": false
   },
   {
-   "id": "event-4d2e9ca8e7d3e4bb84",
+   "id": "event-4078247ff48b2c6685",
    "kind": "event",
    "category": "culture",
-   "title": "Female Business Meetup Regensburg",
+   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Michael Mauerer",
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/female-business-meetup-regensburg/100002005780462357",
+   "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-michael-mauerer/100002005266785937",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-21T00:00:00Z",
    "eventEnd": "2027-01-21T23:59:00Z",
    "dateOnly": true,
-   "venue": "nineOfive Regensburg, Babostraße 113, Regensburg",
+   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, Regensburg",
    "engagement": {},
    "tags": [],
-   "firstSeenAt": "2026-12-23T11:30:21Z",
-   "isNew": false
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-dd596d25ac3fce668f",
@@ -1301,6 +1240,25 @@
    "isNew": true
   },
   {
+   "id": "event-28f1c11435a01355df",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Disney Journeys",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-disney-journeys/2700031044375334",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-29T00:00:00Z",
+   "eventEnd": "2027-02-27T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
    "id": "event-2fda710a2368fc4c6d",
    "kind": "event",
    "category": "culture",
@@ -1322,6 +1280,25 @@
    "isNew": false
   },
   {
+   "id": "event-53dcad1777fd35590c",
+   "kind": "event",
+   "category": "culture",
+   "title": "Barhopping für Singles – Die Speeddating Alternative",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/barhopping-für-singles-die-speeddating-alternative/100002007969042459",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-29T00:00:00Z",
+   "eventEnd": "2027-01-29T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
    "id": "event-92bca96311e3a45b65",
    "kind": "event",
    "category": "culture",
@@ -1338,27 +1315,6 @@
    "engagement": {},
    "tags": [
     "Kultur"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
-   "isNew": false
-  },
-  {
-   "id": "event-dbb3657dd135f5b250",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "das Stadtwerk.Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": false
@@ -1383,6 +1339,47 @@
    ],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-dbb3657dd135f5b250",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar",
+   "excerpt": "🎶 Get Ready for Manowar Live at das Stadtwerk.Donau-Arena on Monday, February 1, 2027! 🎶 This is not just a concert—it's a moment you'll talk about for years. Manowar is set to light up das Stadtwerk.Donau-Arena wit",
+   "url": "https://allevents.in/regensburg/manowar-in-regensburg/3300029650846842",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "das Stadtwerk.Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Konzert",
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": false
+  },
+  {
+   "id": "event-264b6d184cbc173a78",
+   "kind": "event",
+   "category": "culture",
+   "title": "BVMID Unternehmerdialog mit einem Powervortrag von Peter Gawlick",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/bvmid-unternehmerdialog-mit-einem-powervortrag-von-peter-gawlick/100002006370900373",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-04T00:00:00Z",
+   "eventEnd": "2027-02-04T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Sorat Insel Hotel Regensburg, Müllerstraße 7, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   },
   {
    "id": "event-4aa0392e6f6960fba0",
@@ -1423,6 +1420,46 @@
    "tags": [],
    "firstSeenAt": "2026-12-23T11:30:21Z",
    "isNew": false
+  },
+  {
+   "id": "event-5bf18b26aed6a44619",
+   "kind": "event",
+   "category": "concert",
+   "title": "MIDLIFE CRISIS LTD. - der legendäre Rock/Oldie-Kehraus !",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/midlife-crisis-ltd-der-legendäre-rock-oldie-kehraus/200031394422150",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-09T00:00:00Z",
+   "eventEnd": "2027-02-09T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Kulturzentrum Alte Mälzerei, Galgenbergstraße 20,Regensburg,Germany, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Konzert"
+   ],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
+   "id": "event-6105b51dc733abb49e",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Vivaldi's Vier Jahreszeiten",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-vivaldis-vier-jahreszeiten/2700030035678028",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-12T00:00:00Z",
+   "eventEnd": "2027-03-13T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
   }
  ],
  "channels": [
