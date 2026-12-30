@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2026-12-29T12:36:09Z",
+ "generatedAt": "2026-12-30T11:54:49Z",
  "windowDays": 30,
  "stats": {
   "items": 21,
-  "events": 46,
-  "new": 17,
+  "events": 51,
+  "new": 18,
   "sourcesOk": 3,
   "sourcesTotal": 4
  },
@@ -14,14 +14,14 @@
   {
    "id": "reddit",
    "ok": false,
-   "detail": "Arctic Shift nicht erreichbar: HTTPError: HTTP Error 500: Internal Server Error",
+   "detail": "Arctic Shift nicht erreichbar: HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
    "count": 0
   },
   {
    "id": "events",
    "ok": true,
-   "detail": "AllEvents: 46 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
-   "count": 46
+   "detail": "AllEvents: 51 Termine · Eventbrite: 0 Termine · Eventbrite derzeit nicht erreichbar",
+   "count": 51
   },
   {
    "id": "news",
@@ -67,6 +67,23 @@
  },
  "items": [
   {
+   "id": "news-a88c9cea865d141794",
+   "kind": "news",
+   "category": "party",
+   "title": "Silvester in Regensburg: Diese Straßen und Brücken werden gesperrt",
+   "excerpt": "Meldung von Regensburger Nachrichten.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkgyeDBrUHRHLWR6cU1SVGVVUEEybXdCX3RZX3JQSENaS1FhSmY5UGE5ekdlY0ZBcTVVS0RreVl1U18tUUlKbnctTjlVVXE2S2NQSjZYNktXNVpDMGlwcU1XUG54ckxpYW81djlrRV9ZZlNrT0h6Rk0tUl9iU0F4Tk5vNjFrZVczYjhnc1V6TUR3bFFJbHdhLUNkczc2TkFGbk4tS0hELW1Xal9ocEdtdlVlbDhycndrUjNLdDJsMEg?oc=5",
+   "source": "news",
+   "sourceLabel": "Regensburger Nachrichten",
+   "publishedAt": "2026-12-27T12:00:00Z",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
+   "isNew": true
+  },
+  {
    "id": "news-6b63ae838625d76bc4",
    "kind": "news",
    "category": "culture",
@@ -75,7 +92,7 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdktlMFYwdGRrNGZ4U2hEN2xuZUNCdVNvand0SWxHOTFmQ3paUnQ3SHhfLWRPTDZrOTRXRkpJZG1pU3k0WlJyTjZjTnRleWVXbFF5bHVSWjUyQ2NEV05zZWRQUmVkMzZpSDVUYUVJVVg0SjhQSkFCZmlGNzF3ZDJ3TXItSVFUcVlNXzBxSnQ2ckVweU02cWU0anZSWFlFT0tTSG9xVXNiaVotRU1rRF9xM3hxWFlJTmJJNnFmV0MyOVZKM3ZKc05xV2lUakUyNzQtcUQxb0VBekNlWWU2?oc=5",
    "source": "news",
    "sourceLabel": "Mittelbayerische Zeitung",
-   "publishedAt": "2026-12-21T16:02:20Z",
+   "publishedAt": "2026-12-21T08:00:00Z",
    "engagement": {},
    "tags": [
     "Weihnacht"
@@ -96,14 +113,14 @@
    "engagement": {
     "points": 0,
     "comments": 0,
-    "views": 14
+    "views": 15
    },
    "tags": [
     "Konzert"
    ],
    "query": "Regensburg Konzert",
    "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "news-0dd3e84bf4f3dd872d",
@@ -118,23 +135,6 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
-   "id": "news-e2506e5c54607cd914",
-   "kind": "news",
-   "category": "culture",
-   "title": "Märchenhaftes im Winter: Was die Opern in München, Nürnberg und Regensburg zu bieten haben",
-   "excerpt": "Meldung von SZ.de.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd05WSE1LN3gyYnUzTEs4ZXhCVU5UWnZLMjNSOGJZU2xoTmhHQzNTMmVDc2pFSmdBODk1WUpJenVKYnp6Q0t4Z19XX0RtcUFMaWlXNm5aVTdXNE9wd0FYOWFBRGZZRXE5b0IzS2ZWMDRmSFBuMTYwb2JyTUFaX2twYk9ITE0xUnVSTkZuSExCenMxaHVTZjVLcXhUNDdsX1hBWGRzUjhOc0FBTVhCejNTSFNQcDFKNnJEdXl3?oc=5",
-   "source": "news",
-   "sourceLabel": "SZ.de",
-   "publishedAt": "2026-12-16T08:00:00Z",
-   "engagement": {},
-   "tags": [
-    "Kultur"
-   ],
-   "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": false
   },
   {
@@ -514,24 +514,24 @@
  ],
  "events": [
   {
-   "id": "event-ae44201bf346614b46",
+   "id": "event-1640a14f1609f3aeed",
    "kind": "event",
    "category": "culture",
-   "title": "Alte Mälzerei Regensburg - Zusatz-Show",
-   "excerpt": "Das legendäre Konzert lebt weiter! Mit der AC/DC-Revival Band ´89 gibt`s auch 2026 zum Jahresabschluss wieder ordentlich was auf die Ohren! Zu diesem Konzert gibt es eigentlich nichts zu sagen, denn immer wenn die Jungs der AC/DC Revival Band '89 auf der",
-   "url": "https://allevents.in/regensburg/alte-mälzerei-regensburg-zusatz-show/200031393481938",
+   "title": "DI NERO WINTERGARDEN 21.11.-05.01.27",
+   "excerpt": "**DI NERO WINTERGARDEN – WINTERFEELING PUR!** Funkelnde Weihnachtslichter, wunderschön beleuchtete Christbäume und eine ganz besondere Atmosphäre – unser DI NERO Wintergarden ist wieder einer der schönsten Treffpunkte für gemütliche Winterabende mitten i",
+   "url": "https://allevents.in/regensburg/di-nero-wintergarden-2111-050127/200031334555425",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2026-12-29T00:00:00Z",
-   "eventEnd": "2026-12-29T23:59:00Z",
+   "eventStart": "2026-12-23T00:00:00Z",
+   "eventEnd": "2026-12-31T00:00:00Z",
    "dateOnly": true,
-   "venue": "Kulturzentrum Alte Mälzerei, Galgenbergstraße 20, 93053 Regensburg, Deutschland, Regensburg",
+   "venue": "Schottenstraße 4, 93047 Regensburg, Germany, Schottenstraße 4, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Konzert"
+    "Weihnacht"
    ],
-   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "firstSeenAt": "2026-12-30T11:54:49Z",
    "isNew": true
   },
   {
@@ -575,6 +575,27 @@
     "Silvester"
    ],
    "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
+   "id": "event-e5a6841e2efd2e3703",
+   "kind": "event",
+   "category": "party",
+   "title": "🥂🎆 Silvester im Spitalkeller — Italienische Nacht!",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/silvester-im-spitalkeller-italienische-nacht/200031405271648",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2026-12-31T00:00:00Z",
+   "eventEnd": "2026-12-31T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Alte Nürnberger Straße 12, 93059 Regensburg, Germany, Alte Nürnberger Straße 12, 93059 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Silvester"
+   ],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
    "isNew": true
   },
   {
@@ -704,7 +725,7 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-5732d01aaf6c59cfd4",
@@ -726,7 +747,7 @@
     "Fest"
    ],
    "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-bd67131cea7345d188",
@@ -746,6 +767,25 @@
    "tags": [],
    "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
+  },
+  {
+   "id": "event-63a980ef3226778de5",
+   "kind": "event",
+   "category": "culture",
+   "title": "Operettenabend mit dem Ensemble \"InSzene\"",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/operettenabend-mit-dem-ensemble-inszene/200031400734611",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-02T00:00:00Z",
+   "eventEnd": "2027-01-02T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Eichelmühlweg, 93170 Kürn, Germany, Eichelmühlweg 3, 93170 Bernhardswald, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
+   "isNew": true
   },
   {
    "id": "event-0148054beeaa332b8e",
@@ -886,7 +926,7 @@
     "Party"
    ],
    "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "event-3e35ed949c85baf910",
@@ -972,6 +1012,25 @@
    ],
    "firstSeenAt": "2026-12-22T11:39:27Z",
    "isNew": false
+  },
+  {
+   "id": "event-6ba8f88eb154717e68",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Tribut an Linkin Park",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-tribut-an-linkin-park/200031225081132",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-15T00:00:00Z",
+   "eventEnd": "2027-01-15T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Niedermünsterkirche, Niedermünstergasse 6, Regensburg, 93047, Regensburg, DE, Niedermünstergasse 6, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
+   "isNew": true
   },
   {
    "id": "event-a8eb91a68f91460585",
@@ -1076,28 +1135,6 @@
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
    "isNew": false
-  },
-  {
-   "id": "event-aa4c022c82932c1ec0",
-   "kind": "event",
-   "category": "culture",
-   "title": "JENSEITS DER BLAUEN GRENZE | Schauspiel nach dem Roman von Dorit Linke",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/jenseits-der-blauen-grenze-schauspiel-nach-dem-roman-von-dorit-linke/200031148952455",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-17T00:00:00Z",
-   "eventEnd": "2027-01-17T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Junges Theater Regensburg, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Kultur",
-    "Sport"
-   ],
-   "firstSeenAt": "2026-12-29T12:36:09Z",
-   "isNew": true
   },
   {
    "id": "event-bd8c4b0faf94a99e5d",
@@ -1237,25 +1274,25 @@
     "Sport"
    ],
    "firstSeenAt": "2026-12-28T13:11:04Z",
-   "isNew": true
+   "isNew": false
   },
   {
-   "id": "event-28f1c11435a01355df",
+   "id": "event-082a15ecc9eacac7c2",
    "kind": "event",
    "category": "culture",
-   "title": "Candlelight: Disney Journeys",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/candlelight-disney-journeys/2700031044375334",
+   "title": "AUSVERKAUFT! Tom & Basti",
+   "excerpt": "Sie haben definitiv den Schalk im Nacken und sprechen gnadenlos aus, was ihnen im Kopf herumschwirrt. Da kommt es schon mal vor, daß sich der Eine verzweifelt an die Stirn fasst, während der Andere versucht, dem Publikum die eigene Logik verständlich zu m",
+   "url": "https://allevents.in/regensburg/ausverkauft-tom-and-basti/200031340701418",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2027-01-29T00:00:00Z",
-   "eventEnd": "2027-02-27T00:00:00Z",
+   "eventStart": "2027-01-23T00:00:00Z",
+   "eventEnd": "2027-01-23T23:59:00Z",
    "dateOnly": true,
-   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "venue": "Landgasthof Prößl, Lorenzer Straße 2, 93138 Lappersdorf, Deutschland, Regensburg",
    "engagement": {},
    "tags": [],
-   "firstSeenAt": "2026-12-29T12:36:09Z",
+   "firstSeenAt": "2026-12-30T11:54:49Z",
    "isNew": true
   },
   {
@@ -1320,27 +1357,6 @@
    "isNew": false
   },
   {
-   "id": "event-2ce18dd6094338d082",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar Regensburg Tickets",
-   "excerpt": "Manowar at Donau Arena",
-   "url": "https://allevents.in/regensburg/manowar-regensburg-tickets/100029435349519",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Donau-Arena",
-   "engagement": {},
-   "tags": [
-    "Open Air"
-   ],
-   "firstSeenAt": "2026-12-20T21:17:44Z",
-   "isNew": false
-  },
-  {
    "id": "event-dbb3657dd135f5b250",
    "kind": "event",
    "category": "culture",
@@ -1360,6 +1376,27 @@
     "Open Air"
    ],
    "firstSeenAt": "2026-12-20T21:19:46Z",
+   "isNew": false
+  },
+  {
+   "id": "event-2ce18dd6094338d082",
+   "kind": "event",
+   "category": "culture",
+   "title": "Manowar Regensburg Tickets",
+   "excerpt": "Manowar at Donau Arena",
+   "url": "https://allevents.in/regensburg/manowar-regensburg-tickets/100029435349519",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Donau-Arena",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-20T21:17:44Z",
    "isNew": false
   },
   {
@@ -1459,6 +1496,65 @@
    "engagement": {},
    "tags": [],
    "firstSeenAt": "2026-12-29T12:36:09Z",
+   "isNew": true
+  },
+  {
+   "id": "event-706ce990dccdd05d6a",
+   "kind": "event",
+   "category": "culture",
+   "title": "Candlelight: Tribut an Adele",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/candlelight-tribut-an-adele/2700030035677307",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-13T00:00:00Z",
+   "eventEnd": "2027-03-20T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Thon-Dittmer-Palais, Haidplatz 8, Regensburg// 93047, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
+   "isNew": true
+  },
+  {
+   "id": "event-d27728057813264dd7",
+   "kind": "event",
+   "category": "culture",
+   "title": "Electro Wunderland Open Air 2027",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/electro-wunderland-open-air-2027/200031371639652",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-13T00:00:00Z",
+   "eventEnd": "2027-02-14T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Prüfeninger Schlossgarten, Prüfeninger Schloßstraße 75, 93051 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Open Air"
+   ],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
+   "isNew": true
+  },
+  {
+   "id": "event-696002274acd9703a2",
+   "kind": "event",
+   "category": "culture",
+   "title": "RUSSIAN GRAND OPENING OBERTRAUBLING (Ladies Edition)",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/russian-grand-opening-obertraubling-ladies-edition/200031393484104",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-02-13T00:00:00Z",
+   "eventEnd": "2027-02-14T00:00:00Z",
+   "dateOnly": true,
+   "venue": "Airport Obertraubling, Ernst-Frenzel-Str. 16,Obertraubling,Germany, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2026-12-30T11:54:49Z",
    "isNew": true
   }
  ],
