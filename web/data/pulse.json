@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "city": "Regensburg",
- "generatedAt": "2027-01-01T12:51:31Z",
+ "generatedAt": "2027-01-02T11:30:42Z",
  "windowDays": 30,
  "stats": {
   "items": 19,
@@ -48,20 +48,20 @@
    {
     "query": "Regensburg Party",
     "ok": true,
-    "resultCount": 2,
+    "resultCount": 3,
     "relevantCount": 2
    },
    {
     "query": "Regensburg Techno",
     "ok": true,
-    "resultCount": 5,
+    "resultCount": 1,
     "relevantCount": 0
    },
    {
     "query": "Regensburg Konzert",
     "ok": true,
-    "resultCount": 2,
-    "relevantCount": 1
+    "resultCount": 1,
+    "relevantCount": 0
    }
   ]
  },
@@ -70,16 +70,16 @@
    "id": "video-1b4a1d982f0178d479",
    "kind": "video",
    "category": "party",
-   "title": "🎆✨ THIS IS New Year's Eve in GERMANY 4K 🇩🇪 | Fireworks & Party in the Streets of REGENSBURG 2027",
-   "excerpt": "🎆✨ THIS IS New Year's Eve in GERMANY 4K 🇩🇪 | Fireworks & Party in the Streets of REGENSBURG 2027 #GermanyIRL #Regensburg #WalkingTour #walkingtour4k #NewYear2027 #Silvester 🔔 SUBSCRIBE NOW – If You Like/Love Germany! / @oktoberfestirl ❤️ 🎆✨ THIS IS New Year's Eve in GERMANY 4K 🇩🇪 | Fireworks & Party in the Streets of REGENSBURG 2027 🎆❤️ SYLVESTER 2026/2027 IN REGENSBURG – HAPPY NEW YEAR! 🇩🇪✨ Experience an unforgettable New Year's Eve in Regensburg …",
-   "url": "https://www.youtube.com/watch?v=Zdc9_ysIZXU",
+   "title": "🚨 A SPHERICAL SHELL in REGENSBURG on NEW YEAR'S EVE 2027?! This reaction says it all 💥🇩🇪 #kugelbombe",
+   "excerpt": "🚨 A SPHERICAL SHELL in REGENSBURG on NEW YEAR'S EVE 2027?! This reaction says it all 💥🇩🇪 #kugelbombe #GermanyIRL #Regensburg #Kugelbombe 🔔 SUBSCRIBE NOW – If You Like/Love Germany! / @oktoberfestirl ❤️ 🚨 A SPHERICAL SHELL in REGENSBURG on NEW YEAR'S EVE 2027?! This reaction says it all 💥🇩🇪 #kugelbombe 🎆✨ THIS IS New Year's Eve in GERMANY 4K 🇩🇪 | Fireworks & Party in the Streets of REGENSBURG 2027 🎆❤️ SYLVESTER 2026/2027 IN REGENSBURG – HAPPY NEW YEAR! 🇩🇪✨ …",
+   "url": "https://www.youtube.com/watch?v=VdwDRdiJxJY",
    "source": "last30days",
    "sourceLabel": "last30days · YouTube",
    "publishedAt": "2027-01-01T12:00:00Z",
    "engagement": {
-    "points": 4,
+    "points": 5,
     "comments": 1,
-    "views": 85
+    "views": 517
    },
    "tags": [
     "Party",
@@ -502,28 +502,6 @@
    "isNew": true
   },
   {
-   "id": "event-5732d01aaf6c59cfd4",
-   "kind": "event",
-   "category": "concert",
-   "title": "Jockels boarische Grusel Gschicht -Wer Rocky mag, wird Jockel lieben!",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/jockels-boarische-grusel-gschicht-wer-rocky-mag-wird-jockel-lieben/200030800236638",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-01-01T00:00:00Z",
-   "eventEnd": "2027-01-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Dultplatz, 93059 Regensburg, Deutschland, Dultplatz 3, 93059 Regensburg, Deutschland, Regensburg",
-   "engagement": {},
-   "tags": [
-    "Konzert",
-    "Fest"
-   ],
-   "firstSeenAt": "2027-01-01T12:51:31Z",
-   "isNew": true
-  },
-  {
    "id": "event-bd67131cea7345d188",
    "kind": "event",
    "category": "culture",
@@ -703,11 +681,30 @@
    "isNew": true
   },
   {
+   "id": "event-71c8eb1c0ad9ba63f9",
+   "kind": "event",
+   "category": "culture",
+   "title": "LAWRENCE FIELDS SUPERSONIC TRIO",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/lawrence-fields-supersonic-trio/200031407411113",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-08T00:00:00Z",
+   "eventEnd": "2027-01-08T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Bertoldstraße 9, Regensburg, Bertoldstraße 9, 93047 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [],
+   "firstSeenAt": "2027-01-02T11:30:42Z",
+   "isNew": true
+  },
+  {
    "id": "event-f43ff33a029e9749e3",
    "kind": "event",
    "category": "culture",
    "title": "It´s a Menz´World - die late Night Show der Kapelle Josef Menzl",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "excerpt": "Erneut wird die nun als Staatstheater bezeichnete Spielstätte auf die Probe gestellt. Josef Menzl zeigt seine Welt und lädt Gäste ein.",
    "url": "https://allevents.in/regensburg/it´s-a-menz´world-die-late-night-show-der-kapelle-josef-menzl/200030456196351",
    "source": "events",
    "sourceLabel": "AllEvents",
@@ -718,7 +715,8 @@
    "venue": "Staatstheater Regensburg, Bismarckplatz 7, 93047 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Kultur"
+    "Kultur",
+    "Sport"
    ],
    "firstSeenAt": "2027-01-01T12:51:31Z",
    "isNew": true
@@ -745,22 +743,47 @@
    "isNew": true
   },
   {
-   "id": "event-339dc9454467418ed4",
+   "id": "event-f58c0bf7aaf1d574a4",
    "kind": "event",
-   "category": "culture",
-   "title": "Annis wilde Tierabenteuer - Regensburg - Matinee",
+   "category": "party",
+   "title": "Sport-Club Regensburg – KSC Bahnfrei Damm Aschaffenburg",
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/annis-wilde-tierabenteuer-regensburg-matinee/200030909428500",
+   "url": "https://allevents.in/regensburg/sport-club-regensburg-ksc-bahnfrei-damm-aschaffenburg/200031218785654",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-09T00:00:00Z",
    "eventEnd": "2027-01-09T23:59:00Z",
    "dateOnly": true,
-   "venue": "Auditorium Maximum, Albertus-Magnus-Straße 10, 93053 Regensburg, Deutschland, Regensburg",
+   "venue": "Alfons-Auer-Straße 26, 93053 Regensburg, Germany, Alfons-Auer-Straße 26, 93053 Regensburg, Deutschland, Regensburg",
    "engagement": {},
-   "tags": [],
-   "firstSeenAt": "2027-01-01T12:51:31Z",
+   "tags": [
+    "Party",
+    "Sport"
+   ],
+   "firstSeenAt": "2027-01-02T11:30:42Z",
+   "isNew": true
+  },
+  {
+   "id": "event-ea57b9362fe305353b",
+   "kind": "event",
+   "category": "party",
+   "title": "Sport-Club Regensburg 2 – Fortuna Neukirchen",
+   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
+   "url": "https://allevents.in/regensburg/sport-club-regensburg-2-fortuna-neukirchen/200031218782629",
+   "source": "events",
+   "sourceLabel": "AllEvents",
+   "publishedAt": null,
+   "eventStart": "2027-01-09T00:00:00Z",
+   "eventEnd": "2027-01-09T23:59:00Z",
+   "dateOnly": true,
+   "venue": "Alfons-Auer-Straße 26, 93053 Regensburg, Germany, Alfons-Auer-Straße 26, 93053 Regensburg, Deutschland, Regensburg",
+   "engagement": {},
+   "tags": [
+    "Party",
+    "Sport"
+   ],
+   "firstSeenAt": "2027-01-02T11:30:42Z",
    "isNew": true
   },
   {
@@ -953,24 +976,25 @@
    "isNew": true
   },
   {
-   "id": "event-8c62737b1827d09c03",
+   "id": "event-ff72cd596abe3dc6df",
    "kind": "event",
    "category": "party",
-   "title": "NEW YEARS BASH VOL.4 presented by MYSTERICA - Support: SCAR COLLECTOR",
+   "title": "Sport-Club Regensburg – SpVgg Pirk",
    "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/new-years-bash-vol4-presented-by-mysterica-support-scar-collector/200029484939945",
+   "url": "https://allevents.in/regensburg/sport-club-regensburg-spvgg-pirk/200031383357411",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
    "eventStart": "2027-01-16T00:00:00Z",
    "eventEnd": "2027-01-16T23:59:00Z",
    "dateOnly": true,
-   "venue": "Airport Obertraubling, Ernst-Frenzel-Str. 16,Obertraubling,Germany, Regensburg",
+   "venue": "Alfons-Auer-Straße 26, 93053 Regensburg, Germany, Alfons-Auer-Straße 26, 93053 Regensburg, Deutschland, Regensburg",
    "engagement": {},
    "tags": [
-    "Silvester"
+    "Party",
+    "Sport"
    ],
-   "firstSeenAt": "2027-01-01T12:51:31Z",
+   "firstSeenAt": "2027-01-02T11:30:42Z",
    "isNew": true
   },
   {
@@ -1212,22 +1236,22 @@
    "isNew": true
   },
   {
-   "id": "event-57a3fb2a7b05a269f5",
+   "id": "event-2ce18dd6094338d082",
    "kind": "event",
    "category": "culture",
-   "title": "Bad Abbacher Kinderfasching",
-   "excerpt": "Termin im Eventportal AllEvents. Weitere Angaben beim Veranstalter.",
-   "url": "https://allevents.in/regensburg/bad-abbacher-kinderfasching/200031147995716",
+   "title": "Manowar Regensburg Tickets",
+   "excerpt": "Manowar at Donau Arena",
+   "url": "https://allevents.in/regensburg/manowar-regensburg-tickets/100029435349519",
    "source": "events",
    "sourceLabel": "AllEvents",
    "publishedAt": null,
-   "eventStart": "2027-01-31T00:00:00Z",
-   "eventEnd": "2027-01-31T23:59:00Z",
+   "eventStart": "2027-02-01T00:00:00Z",
+   "eventEnd": "2027-02-01T23:59:00Z",
    "dateOnly": true,
-   "venue": "Kurhaus, Kaiser-Karl-V.-Allee 5, 93077 Bad Abbach, Deutschland, Kaiser-Karl-V.-Allee 5, 93077 Bad Abbach, Deutschland, Regensburg",
+   "venue": "Donau-Arena",
    "engagement": {},
    "tags": [
-    "Fest"
+    "Open Air"
    ],
    "firstSeenAt": "2027-01-01T12:51:31Z",
    "isNew": true
@@ -1249,27 +1273,6 @@
    "engagement": {},
    "tags": [
     "Konzert",
-    "Open Air"
-   ],
-   "firstSeenAt": "2027-01-01T12:51:31Z",
-   "isNew": true
-  },
-  {
-   "id": "event-2ce18dd6094338d082",
-   "kind": "event",
-   "category": "culture",
-   "title": "Manowar Regensburg Tickets",
-   "excerpt": "Manowar at Donau Arena",
-   "url": "https://allevents.in/regensburg/manowar-regensburg-tickets/100029435349519",
-   "source": "events",
-   "sourceLabel": "AllEvents",
-   "publishedAt": null,
-   "eventStart": "2027-02-01T00:00:00Z",
-   "eventEnd": "2027-02-01T23:59:00Z",
-   "dateOnly": true,
-   "venue": "Donau-Arena",
-   "engagement": {},
-   "tags": [
     "Open Air"
    ],
    "firstSeenAt": "2027-01-01T12:51:31Z",
